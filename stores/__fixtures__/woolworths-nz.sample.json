@@ -1,0 +1,2863 @@
+{
+    "endpoint": "https://www.woolworths.co.nz/api/v1/products?target=browse&dasFilter=Department;;fruit-veg;false&page=1&size=24",
+    "capturedAt": "2026-04-17T22:11:26.211Z",
+    "topLevelKeys": [
+        "products",
+        "dasFacets",
+        "facets",
+        "sortOptions",
+        "currentPageSize",
+        "currentSortOption",
+        "brandSuggestions",
+        "breadcrumb",
+        "partialFailures",
+        "targetedOfferDetails",
+        "action",
+        "isSuccessful",
+        "rootUrl",
+        "context",
+        "messages",
+        "changeOrderCheck"
+    ],
+    "itemCount": 28,
+    "sampleItems": [
+        {
+            "type": "Product",
+            "name": "fresh fruit bananas snack pack",
+            "barcode": "5099368909242",
+            "variety": "snack pack",
+            "brand": "fresh fruit",
+            "slug": "fresh-fruit-bananas-snack-pack",
+            "sku": "644247",
+            "unit": "Each",
+            "selectedPurchasingUnit": null,
+            "price": {
+                "originalPrice": 4.45,
+                "salePrice": 3.5,
+                "savePrice": 0.95,
+                "savePercentage": 20,
+                "canShowSavings": false,
+                "hasBonusPoints": false,
+                "isClubPrice": false,
+                "isSpecial": false,
+                "isNew": false,
+                "canShowOriginalPrice": true,
+                "discount": null,
+                "total": null,
+                "isTargetedOffer": false,
+                "averagePricePerSingleUnit": null,
+                "isBoostOffer": false,
+                "purchasingUnitPrice": null,
+                "orderedPrice": null,
+                "isUsingOrderedPrice": false,
+                "currentPricingMatchesOrderedPricing": null,
+                "extendedListPrice": null,
+                "originalAveragePricePerSingleUnit": null,
+                "promotionStartDate": null,
+                "promotionEndDate": null
+            },
+            "images": {
+                "small": "https://assets.woolworths.com.au/images/2010/644247.jpg?impolicy=wowcdxwbjbx&w=65&h=65",
+                "big": "https://assets.woolworths.com.au/images/2010/644247.jpg?impolicy=wowcdxwbjbx&w=200&h=200"
+            },
+            "quantity": {
+                "min": 1,
+                "max": 36,
+                "increment": 1,
+                "value": null,
+                "quantityInOrder": null,
+                "purchasingQuantityString": null
+            },
+            "stockLevel": 3,
+            "eachUnitQuantity": null,
+            "averageWeightPerUnit": null,
+            "size": {
+                "cupListPrice": 0,
+                "cupPrice": 0,
+                "cupMeasure": null,
+                "packageType": null,
+                "volumeSize": "6pack"
+            },
+            "hasShopperNotes": null,
+            "productTag": {
+                "tagType": "Other",
+                "multiBuy": null,
+                "bonusPoints": null,
+                "additionalTag": {
+                    "name": "Fresh Deals",
+                    "link": "",
+                    "imagePath": "/Content/PromotionTags/F24_Fresh_deal.png",
+                    "linkTarget": "_self",
+                    "altText": "Fresh Deals"
+                },
+                "targetedOffer": null,
+                "boostOffer": null
+            },
+            "departments": [
+                {
+                    "id": 1,
+                    "name": "Fruit & Veg"
+                }
+            ],
+            "subsAllowed": false,
+            "supportsBothEachAndKgPricing": false,
+            "adId": null,
+            "brandSuggestionId": null,
+            "brandSuggestionName": null,
+            "priceUnitLabel": null,
+            "availabilityStatus": "In Stock",
+            "onlineSample": null,
+            "onlineSampleRealProductMapId": 0,
+            "isAgeRestricted": false,
+            "isTobaccoProduct": false
+        },
+        {
+            "type": "Product",
+            "name": "fresh fruit bananas yellow loose",
+            "barcode": "9354829000064",
+            "variety": "yellow loose",
+            "brand": "fresh fruit",
+            "slug": "fresh-fruit-bananas-yellow-loose",
+            "sku": "133211",
+            "unit": "Kg",
+            "selectedPurchasingUnit": null,
+            "price": {
+                "originalPrice": 3.75,
+                "salePrice": 3.75,
+                "savePrice": 0,
+                "savePercentage": 0,
+                "canShowSavings": true,
+                "hasBonusPoints": false,
+                "isClubPrice": false,
+                "isSpecial": false,
+                "isNew": false,
+                "canShowOriginalPrice": true,
+                "discount": null,
+                "total": null,
+                "isTargetedOffer": false,
+                "averagePricePerSingleUnit": 0.94,
+                "isBoostOffer": false,
+                "purchasingUnitPrice": null,
+                "orderedPrice": null,
+                "isUsingOrderedPrice": false,
+                "currentPricingMatchesOrderedPricing": null,
+                "extendedListPrice": null,
+                "originalAveragePricePerSingleUnit": null,
+                "promotionStartDate": null,
+                "promotionEndDate": null
+            },
+            "images": {
+                "small": "https://assets.woolworths.com.au/images/2010/133211.jpg?impolicy=wowcdxwbjbx&w=65&h=65",
+                "big": "https://assets.woolworths.com.au/images/2010/133211.jpg?impolicy=wowcdxwbjbx&w=200&h=200"
+            },
+            "quantity": {
+                "min": 0.25,
+                "max": 100,
+                "increment": 0.25,
+                "value": null,
+                "quantityInOrder": null,
+                "purchasingQuantityString": null
+            },
+            "stockLevel": 3,
+            "eachUnitQuantity": null,
+            "averageWeightPerUnit": 0.25,
+            "size": {
+                "cupListPrice": 3.75,
+                "cupPrice": 3.75,
+                "cupMeasure": "1kg",
+                "packageType": "min order 250g",
+                "volumeSize": null
+            },
+            "hasShopperNotes": null,
+            "productTag": {
+                "tagType": "Other",
+                "multiBuy": null,
+                "bonusPoints": null,
+                "additionalTag": {
+                    "name": "Countdown's Own",
+                    "link": "/shop/productgroup/80842",
+                    "imagePath": "/Content/PromotionTags/F24_Own_brand.png",
+                    "linkTarget": "_self",
+                    "altText": null
+                },
+                "targetedOffer": null,
+                "boostOffer": null
+            },
+            "departments": [
+                {
+                    "id": 15,
+                    "name": "Mother's Day"
+                }
+            ],
+            "subsAllowed": false,
+            "supportsBothEachAndKgPricing": true,
+            "adId": null,
+            "brandSuggestionId": null,
+            "brandSuggestionName": null,
+            "priceUnitLabel": null,
+            "availabilityStatus": "In Stock",
+            "onlineSample": null,
+            "onlineSampleRealProductMapId": 0,
+            "isAgeRestricted": false,
+            "isTobaccoProduct": false
+        },
+        {
+            "type": "Product",
+            "name": "fresh vegetable onions brown",
+            "barcode": "9414742352296",
+            "variety": "brown",
+            "brand": "fresh vegetable",
+            "slug": "fresh-vegetable-onions-brown",
+            "sku": "144329",
+            "unit": "Kg",
+            "selectedPurchasingUnit": null,
+            "price": {
+                "originalPrice": 2.2,
+                "salePrice": 2.2,
+                "savePrice": 0,
+                "savePercentage": 0,
+                "canShowSavings": true,
+                "hasBonusPoints": false,
+                "isClubPrice": false,
+                "isSpecial": false,
+                "isNew": false,
+                "canShowOriginalPrice": true,
+                "discount": null,
+                "total": null,
+                "isTargetedOffer": false,
+                "averagePricePerSingleUnit": 0.33,
+                "isBoostOffer": false,
+                "purchasingUnitPrice": null,
+                "orderedPrice": null,
+                "isUsingOrderedPrice": false,
+                "currentPricingMatchesOrderedPricing": null,
+                "extendedListPrice": null,
+                "originalAveragePricePerSingleUnit": null,
+                "promotionStartDate": null,
+                "promotionEndDate": null
+            },
+            "images": {
+                "small": "https://assets.woolworths.com.au/images/2010/144329.jpg?impolicy=wowcdxwbjbx&w=65&h=65",
+                "big": "https://assets.woolworths.com.au/images/2010/144329.jpg?impolicy=wowcdxwbjbx&w=200&h=200"
+            },
+            "quantity": {
+                "min": 0.1,
+                "max": 100,
+                "increment": 0.1,
+                "value": null,
+                "quantityInOrder": null,
+                "purchasingQuantityString": null
+            },
+            "stockLevel": 3,
+            "eachUnitQuantity": null,
+            "averageWeightPerUnit": 0.15,
+            "size": {
+                "cupListPrice": 2.2,
+                "cupPrice": 2.2,
+                "cupMeasure": "1kg",
+                "packageType": "loose",
+                "volumeSize": "per kg"
+            },
+            "hasShopperNotes": null,
+            "productTag": {
+                "tagType": "Other",
+                "multiBuy": null,
+                "bonusPoints": null,
+                "additionalTag": {
+                    "name": "Countdown's Own",
+                    "link": "/shop/productgroup/80842",
+                    "imagePath": "/Content/PromotionTags/F24_Own_brand.png",
+                    "linkTarget": "_self",
+                    "altText": null
+                },
+                "targetedOffer": null,
+                "boostOffer": null
+            },
+            "departments": [
+                {
+                    "id": 1,
+                    "name": "Fruit & Veg"
+                }
+            ],
+            "subsAllowed": false,
+            "supportsBothEachAndKgPricing": true,
+            "adId": null,
+            "brandSuggestionId": null,
+            "brandSuggestionName": null,
+            "priceUnitLabel": null,
+            "availabilityStatus": "In Stock",
+            "onlineSample": null,
+            "onlineSampleRealProductMapId": 0,
+            "isAgeRestricted": false,
+            "isTobaccoProduct": false
+        },
+        {
+            "type": "PromotionalCarousel",
+            "id": 1535,
+            "name": "F2642-Boost your Budget",
+            "image": {
+                "src": "/Content/Banners/F2640-BYB-CIGCD.png",
+                "alt": null
+            },
+            "mobileImage": {
+                "src": "/Content/Banners/F2640-BYB-CIGCM.png",
+                "alt": null
+            },
+            "link": "/shop/content/boost-your-budget",
+            "positionIndex": 4,
+            "headingText": null,
+            "paragraphText": null,
+            "products": [
+                {
+                    "type": "Product",
+                    "name": "pataks recipe base butter chicken mild",
+                    "barcode": "5011308901536",
+                    "variety": "butter chicken mild",
+                    "brand": "pataks",
+                    "slug": "pataks-recipe-base-butter-chicken-mild",
+                    "sku": "580621",
+                    "unit": "Each",
+                    "selectedPurchasingUnit": null,
+                    "price": {
+                        "originalPrice": 5.75,
+                        "salePrice": 4.5,
+                        "savePrice": 1.25,
+                        "savePercentage": 20,
+                        "canShowSavings": true,
+                        "hasBonusPoints": false,
+                        "isClubPrice": false,
+                        "isSpecial": true,
+                        "isNew": false,
+                        "canShowOriginalPrice": true,
+                        "discount": null,
+                        "total": null,
+                        "isTargetedOffer": false,
+                        "averagePricePerSingleUnit": null,
+                        "isBoostOffer": false,
+                        "purchasingUnitPrice": null,
+                        "orderedPrice": null,
+                        "isUsingOrderedPrice": false,
+                        "currentPricingMatchesOrderedPricing": null,
+                        "extendedListPrice": null,
+                        "originalAveragePricePerSingleUnit": null,
+                        "promotionStartDate": null,
+                        "promotionEndDate": null
+                    },
+                    "images": {
+                        "small": "https://assets.woolworths.com.au/images/2010/580621.jpg?impolicy=wowcdxwbjbx&w=65&h=65",
+                        "big": "https://assets.woolworths.com.au/images/2010/580621.jpg?impolicy=wowcdxwbjbx&w=200&h=200"
+                    },
+                    "quantity": {
+                        "min": 1,
+                        "max": 36,
+                        "increment": 1,
+                        "value": null,
+                        "quantityInOrder": null,
+                        "purchasingQuantityString": null
+                    },
+                    "stockLevel": 3,
+                    "eachUnitQuantity": null,
+                    "averageWeightPerUnit": null,
+                    "size": {
+                        "cupListPrice": 1.28,
+                        "cupPrice": 1,
+                        "cupMeasure": "100g",
+                        "packageType": "jar",
+                        "volumeSize": "450g"
+                    },
+                    "hasShopperNotes": false,
+                    "productTag": {
+                        "tagType": "Other",
+                        "multiBuy": null,
+                        "bonusPoints": null,
+                        "additionalTag": {
+                            "name": "F2640 Boost Your Budget",
+                            "link": "/shop/content/boost-your-budget",
+                            "imagePath": "/Content/PromotionTags/F2640-BYB-tag.png",
+                            "linkTarget": "_self",
+                            "altText": "Collect 10x Everyday Rewards points"
+                        },
+                        "targetedOffer": null,
+                        "boostOffer": null
+                    },
+                    "departments": [
+                        {
+                            "id": 7,
+                            "name": "Pantry"
+                        }
+                    ],
+                    "subsAllowed": false,
+                    "supportsBothEachAndKgPricing": false,
+                    "adId": null,
+                    "brandSuggestionId": null,
+                    "brandSuggestionName": null,
+                    "priceUnitLabel": null,
+                    "availabilityStatus": "In Stock",
+                    "onlineSample": null,
+                    "onlineSampleRealProductMapId": 0,
+                    "isAgeRestricted": false,
+                    "isTobaccoProduct": false
+                },
+                {
+                    "type": "Product",
+                    "name": "monster energy drink zero ultra",
+                    "barcode": "9342866000482",
+                    "variety": "zero ultra",
+                    "brand": "monster",
+                    "slug": "monster-energy-drink-zero-ultra",
+                    "sku": "489787",
+                    "unit": "Each",
+                    "selectedPurchasingUnit": null,
+                    "price": {
+                        "originalPrice": 3.69,
+                        "salePrice": 3,
+                        "savePrice": 0.69,
+                        "savePercentage": 0,
+                        "canShowSavings": true,
+                        "hasBonusPoints": false,
+                        "isClubPrice": false,
+                        "isSpecial": true,
+                        "isNew": false,
+                        "canShowOriginalPrice": true,
+                        "discount": null,
+                        "total": null,
+                        "isTargetedOffer": false,
+                        "averagePricePerSingleUnit": null,
+                        "isBoostOffer": false,
+                        "purchasingUnitPrice": null,
+                        "orderedPrice": null,
+                        "isUsingOrderedPrice": false,
+                        "currentPricingMatchesOrderedPricing": null,
+                        "extendedListPrice": null,
+                        "originalAveragePricePerSingleUnit": null,
+                        "promotionStartDate": null,
+                        "promotionEndDate": null
+                    },
+                    "images": {
+                        "small": "https://assets.woolworths.com.au/images/2010/489787.jpg?impolicy=wowcdxwbjbx&w=65&h=65",
+                        "big": "https://assets.woolworths.com.au/images/2010/489787.jpg?impolicy=wowcdxwbjbx&w=200&h=200"
+                    },
+                    "quantity": {
+                        "min": 1,
+                        "max": 36,
+                        "increment": 1,
+                        "value": null,
+                        "quantityInOrder": null,
+                        "purchasingQuantityString": null
+                    },
+                    "stockLevel": 3,
+                    "eachUnitQuantity": null,
+                    "averageWeightPerUnit": null,
+                    "size": {
+                        "cupListPrice": 7.38,
+                        "cupPrice": 6,
+                        "cupMeasure": "1L",
+                        "packageType": "single can",
+                        "volumeSize": "500mL"
+                    },
+                    "hasShopperNotes": false,
+                    "productTag": {
+                        "tagType": "Other",
+                        "multiBuy": null,
+                        "bonusPoints": null,
+                        "additionalTag": {
+                            "name": "F2640 Boost Your Budget",
+                            "link": "/shop/content/boost-your-budget",
+                            "imagePath": "/Content/PromotionTags/F2640-BYB-tag.png",
+                            "linkTarget": "_self",
+                            "altText": "Collect 10x Everyday Rewards points"
+                        },
+                        "targetedOffer": null,
+                        "boostOffer": null
+                    },
+                    "departments": [
+                        {
+                            "id": 9,
+                            "name": "Drinks"
+                        }
+                    ],
+                    "subsAllowed": false,
+                    "supportsBothEachAndKgPricing": false,
+                    "adId": null,
+                    "brandSuggestionId": null,
+                    "brandSuggestionName": null,
+                    "priceUnitLabel": null,
+                    "availabilityStatus": "In Stock",
+                    "onlineSample": null,
+                    "onlineSampleRealProductMapId": 0,
+                    "isAgeRestricted": false,
+                    "isTobaccoProduct": false
+                },
+                {
+                    "type": "Product",
+                    "name": "energizer max plus aaa battery ",
+                    "barcode": "8888021204452",
+                    "variety": null,
+                    "brand": "energizer max plus",
+                    "slug": "energizer-max-plus-aaa-battery",
+                    "sku": "335219",
+                    "unit": "Each",
+                    "selectedPurchasingUnit": null,
+                    "price": {
+                        "originalPrice": 27,
+                        "salePrice": 20,
+                        "savePrice": 7,
+                        "savePercentage": 25,
+                        "canShowSavings": true,
+                        "hasBonusPoints": false,
+                        "isClubPrice": false,
+                        "isSpecial": true,
+                        "isNew": false,
+                        "canShowOriginalPrice": true,
+                        "discount": null,
+                        "total": null,
+                        "isTargetedOffer": false,
+                        "averagePricePerSingleUnit": null,
+                        "isBoostOffer": false,
+                        "purchasingUnitPrice": null,
+                        "orderedPrice": null,
+                        "isUsingOrderedPrice": false,
+                        "currentPricingMatchesOrderedPricing": null,
+                        "extendedListPrice": null,
+                        "originalAveragePricePerSingleUnit": null,
+                        "promotionStartDate": null,
+                        "promotionEndDate": null
+                    },
+                    "images": {
+                        "small": "https://assets.woolworths.com.au/images/2010/335219.jpg?impolicy=wowcdxwbjbx&w=65&h=65",
+                        "big": "https://assets.woolworths.com.au/images/2010/335219.jpg?impolicy=wowcdxwbjbx&w=200&h=200"
+                    },
+                    "quantity": {
+                        "min": 1,
+                        "max": 36,
+                        "increment": 1,
+                        "value": null,
+                        "quantityInOrder": null,
+                        "purchasingQuantityString": null
+                    },
+                    "stockLevel": 3,
+                    "eachUnitQuantity": null,
+                    "averageWeightPerUnit": null,
+                    "size": {
+                        "cupListPrice": 2.7,
+                        "cupPrice": 2,
+                        "cupMeasure": "1ea",
+                        "packageType": null,
+                        "volumeSize": "10pack"
+                    },
+                    "hasShopperNotes": false,
+                    "productTag": {
+                        "tagType": "Other",
+                        "multiBuy": null,
+                        "bonusPoints": null,
+                        "additionalTag": {
+                            "name": "F2640 Boost Your Budget",
+                            "link": "/shop/content/boost-your-budget",
+                            "imagePath": "/Content/PromotionTags/F2640-BYB-tag.png",
+                            "linkTarget": "_self",
+                            "altText": "Collect 10x Everyday Rewards points"
+                        },
+                        "targetedOffer": null,
+                        "boostOffer": null
+                    },
+                    "departments": [
+                        {
+                            "id": 11,
+                            "name": "Household"
+                        }
+                    ],
+                    "subsAllowed": false,
+                    "supportsBothEachAndKgPricing": false,
+                    "adId": null,
+                    "brandSuggestionId": null,
+                    "brandSuggestionName": null,
+                    "priceUnitLabel": null,
+                    "availabilityStatus": "In Stock",
+                    "onlineSample": null,
+                    "onlineSampleRealProductMapId": 0,
+                    "isAgeRestricted": false,
+                    "isTobaccoProduct": false
+                },
+                {
+                    "type": "Product",
+                    "name": "head & shoulders 2 in 1 shampoo & conditioner for clean scalp",
+                    "barcode": "4987176038678",
+                    "variety": "for clean scalp",
+                    "brand": "head & shoulders",
+                    "slug": "head-shoulders-2-in-1-shampoo-conditioner-for-clean-scalp",
+                    "sku": "147667",
+                    "unit": "Each",
+                    "selectedPurchasingUnit": null,
+                    "price": {
+                        "originalPrice": 14.99,
+                        "salePrice": 10,
+                        "savePrice": 4.99,
+                        "savePercentage": 33,
+                        "canShowSavings": true,
+                        "hasBonusPoints": false,
+                        "isClubPrice": false,
+                        "isSpecial": true,
+                        "isNew": false,
+                        "canShowOriginalPrice": true,
+                        "discount": null,
+                        "total": null,
+                        "isTargetedOffer": false,
+                        "averagePricePerSingleUnit": null,
+                        "isBoostOffer": false,
+                        "purchasingUnitPrice": null,
+                        "orderedPrice": null,
+                        "isUsingOrderedPrice": false,
+                        "currentPricingMatchesOrderedPricing": null,
+                        "extendedListPrice": null,
+                        "originalAveragePricePerSingleUnit": null,
+                        "promotionStartDate": null,
+                        "promotionEndDate": null
+                    },
+                    "images": {
+                        "small": "https://assets.woolworths.com.au/images/2010/147667.jpg?impolicy=wowcdxwbjbx&w=65&h=65",
+                        "big": "https://assets.woolworths.com.au/images/2010/147667.jpg?impolicy=wowcdxwbjbx&w=200&h=200"
+                    },
+                    "quantity": {
+                        "min": 1,
+                        "max": 36,
+                        "increment": 1,
+                        "value": null,
+                        "quantityInOrder": null,
+                        "purchasingQuantityString": null
+                    },
+                    "stockLevel": 3,
+                    "eachUnitQuantity": null,
+                    "averageWeightPerUnit": null,
+                    "size": {
+                        "cupListPrice": 4.28,
+                        "cupPrice": 2.86,
+                        "cupMeasure": "100mL",
+                        "packageType": null,
+                        "volumeSize": "350mL"
+                    },
+                    "hasShopperNotes": false,
+                    "productTag": {
+                        "tagType": "Other",
+                        "multiBuy": null,
+                        "bonusPoints": null,
+                        "additionalTag": {
+                            "name": "F2640 Boost Your Budget",
+                            "link": "/shop/content/boost-your-budget",
+                            "imagePath": "/Content/PromotionTags/F2640-BYB-tag.png",
+                            "linkTarget": "_self",
+                            "altText": "Collect 10x Everyday Rewards points"
+                        },
+                        "targetedOffer": null,
+                        "boostOffer": null
+                    },
+                    "departments": [
+                        {
+                            "id": 10,
+                            "name": "Health & Body"
+                        }
+                    ],
+                    "subsAllowed": false,
+                    "supportsBothEachAndKgPricing": false,
+                    "adId": null,
+                    "brandSuggestionId": null,
+                    "brandSuggestionName": null,
+                    "priceUnitLabel": null,
+                    "availabilityStatus": "In Stock",
+                    "onlineSample": null,
+                    "onlineSampleRealProductMapId": 0,
+                    "isAgeRestricted": false,
+                    "isTobaccoProduct": false
+                },
+                {
+                    "type": "Product",
+                    "name": "pataks recipe base korma rich creamy coconut mild",
+                    "barcode": "5011308901505",
+                    "variety": "korma rich creamy coconut mild",
+                    "brand": "pataks",
+                    "slug": "pataks-recipe-base-korma-rich-creamy-coconut-mild",
+                    "sku": "580625",
+                    "unit": "Each",
+                    "selectedPurchasingUnit": null,
+                    "price": {
+                        "originalPrice": 5.75,
+                        "salePrice": 4.5,
+                        "savePrice": 1.25,
+                        "savePercentage": 20,
+                        "canShowSavings": true,
+                        "hasBonusPoints": false,
+                        "isClubPrice": false,
+                        "isSpecial": true,
+                        "isNew": false,
+                        "canShowOriginalPrice": true,
+                        "discount": null,
+                        "total": null,
+                        "isTargetedOffer": false,
+                        "averagePricePerSingleUnit": null,
+                        "isBoostOffer": false,
+                        "purchasingUnitPrice": null,
+                        "orderedPrice": null,
+                        "isUsingOrderedPrice": false,
+                        "currentPricingMatchesOrderedPricing": null,
+                        "extendedListPrice": null,
+                        "originalAveragePricePerSingleUnit": null,
+                        "promotionStartDate": null,
+                        "promotionEndDate": null
+                    },
+                    "images": {
+                        "small": "https://assets.woolworths.com.au/images/2010/580625.jpg?impolicy=wowcdxwbjbx&w=65&h=65",
+                        "big": "https://assets.woolworths.com.au/images/2010/580625.jpg?impolicy=wowcdxwbjbx&w=200&h=200"
+                    },
+                    "quantity": {
+                        "min": 1,
+                        "max": 36,
+                        "increment": 1,
+                        "value": null,
+                        "quantityInOrder": null,
+                        "purchasingQuantityString": null
+                    },
+                    "stockLevel": 3,
+                    "eachUnitQuantity": null,
+                    "averageWeightPerUnit": null,
+                    "size": {
+                        "cupListPrice": 1.28,
+                        "cupPrice": 1,
+                        "cupMeasure": "100g",
+                        "packageType": "jar",
+                        "volumeSize": "450g"
+                    },
+                    "hasShopperNotes": false,
+                    "productTag": {
+                        "tagType": "Other",
+                        "multiBuy": null,
+                        "bonusPoints": null,
+                        "additionalTag": {
+                            "name": "F2640 Boost Your Budget",
+                            "link": "/shop/content/boost-your-budget",
+                            "imagePath": "/Content/PromotionTags/F2640-BYB-tag.png",
+                            "linkTarget": "_self",
+                            "altText": "Collect 10x Everyday Rewards points"
+                        },
+                        "targetedOffer": null,
+                        "boostOffer": null
+                    },
+                    "departments": [
+                        {
+                            "id": 7,
+                            "name": "Pantry"
+                        }
+                    ],
+                    "subsAllowed": false,
+                    "supportsBothEachAndKgPricing": false,
+                    "adId": null,
+                    "brandSuggestionId": null,
+                    "brandSuggestionName": null,
+                    "priceUnitLabel": null,
+                    "availabilityStatus": "In Stock",
+                    "onlineSample": null,
+                    "onlineSampleRealProductMapId": 0,
+                    "isAgeRestricted": false,
+                    "isTobaccoProduct": false
+                },
+                {
+                    "type": "Product",
+                    "name": "monster energy drink mango loco",
+                    "barcode": "9342866000635",
+                    "variety": "mango loco",
+                    "brand": "monster",
+                    "slug": "monster-energy-drink-mango-loco",
+                    "sku": "698612",
+                    "unit": "Each",
+                    "selectedPurchasingUnit": null,
+                    "price": {
+                        "originalPrice": 3.69,
+                        "salePrice": 3,
+                        "savePrice": 0.69,
+                        "savePercentage": 0,
+                        "canShowSavings": true,
+                        "hasBonusPoints": false,
+                        "isClubPrice": false,
+                        "isSpecial": true,
+                        "isNew": false,
+                        "canShowOriginalPrice": true,
+                        "discount": null,
+                        "total": null,
+                        "isTargetedOffer": false,
+                        "averagePricePerSingleUnit": null,
+                        "isBoostOffer": false,
+                        "purchasingUnitPrice": null,
+                        "orderedPrice": null,
+                        "isUsingOrderedPrice": false,
+                        "currentPricingMatchesOrderedPricing": null,
+                        "extendedListPrice": null,
+                        "originalAveragePricePerSingleUnit": null,
+                        "promotionStartDate": null,
+                        "promotionEndDate": null
+                    },
+                    "images": {
+                        "small": "https://assets.woolworths.com.au/images/2010/698612.jpg?impolicy=wowcdxwbjbx&w=65&h=65",
+                        "big": "https://assets.woolworths.com.au/images/2010/698612.jpg?impolicy=wowcdxwbjbx&w=200&h=200"
+                    },
+                    "quantity": {
+                        "min": 1,
+                        "max": 36,
+                        "increment": 1,
+                        "value": null,
+                        "quantityInOrder": null,
+                        "purchasingQuantityString": null
+                    },
+                    "stockLevel": 3,
+                    "eachUnitQuantity": null,
+                    "averageWeightPerUnit": null,
+                    "size": {
+                        "cupListPrice": 7.38,
+                        "cupPrice": 6,
+                        "cupMeasure": "1L",
+                        "packageType": "single can",
+                        "volumeSize": "500mL"
+                    },
+                    "hasShopperNotes": false,
+                    "productTag": {
+                        "tagType": "Other",
+                        "multiBuy": null,
+                        "bonusPoints": null,
+                        "additionalTag": {
+                            "name": "F2640 Boost Your Budget",
+                            "link": "/shop/content/boost-your-budget",
+                            "imagePath": "/Content/PromotionTags/F2640-BYB-tag.png",
+                            "linkTarget": "_self",
+                            "altText": "Collect 10x Everyday Rewards points"
+                        },
+                        "targetedOffer": null,
+                        "boostOffer": null
+                    },
+                    "departments": [
+                        {
+                            "id": 9,
+                            "name": "Drinks"
+                        }
+                    ],
+                    "subsAllowed": false,
+                    "supportsBothEachAndKgPricing": false,
+                    "adId": null,
+                    "brandSuggestionId": null,
+                    "brandSuggestionName": null,
+                    "priceUnitLabel": null,
+                    "availabilityStatus": "In Stock",
+                    "onlineSample": null,
+                    "onlineSampleRealProductMapId": 0,
+                    "isAgeRestricted": false,
+                    "isTobaccoProduct": false
+                },
+                {
+                    "type": "Product",
+                    "name": "energizer max plus aa battery ",
+                    "barcode": "8888021204445",
+                    "variety": null,
+                    "brand": "energizer max plus",
+                    "slug": "energizer-max-plus-aa-battery",
+                    "sku": "335216",
+                    "unit": "Each",
+                    "selectedPurchasingUnit": null,
+                    "price": {
+                        "originalPrice": 27,
+                        "salePrice": 20,
+                        "savePrice": 7,
+                        "savePercentage": 25,
+                        "canShowSavings": true,
+                        "hasBonusPoints": false,
+                        "isClubPrice": false,
+                        "isSpecial": true,
+                        "isNew": false,
+                        "canShowOriginalPrice": true,
+                        "discount": null,
+                        "total": null,
+                        "isTargetedOffer": false,
+                        "averagePricePerSingleUnit": null,
+                        "isBoostOffer": false,
+                        "purchasingUnitPrice": null,
+                        "orderedPrice": null,
+                        "isUsingOrderedPrice": false,
+                        "currentPricingMatchesOrderedPricing": null,
+                        "extendedListPrice": null,
+                        "originalAveragePricePerSingleUnit": null,
+                        "promotionStartDate": null,
+                        "promotionEndDate": null
+                    },
+                    "images": {
+                        "small": "https://assets.woolworths.com.au/images/2010/335216.jpg?impolicy=wowcdxwbjbx&w=65&h=65",
+                        "big": "https://assets.woolworths.com.au/images/2010/335216.jpg?impolicy=wowcdxwbjbx&w=200&h=200"
+                    },
+                    "quantity": {
+                        "min": 1,
+                        "max": 36,
+                        "increment": 1,
+                        "value": null,
+                        "quantityInOrder": null,
+                        "purchasingQuantityString": null
+                    },
+                    "stockLevel": 3,
+                    "eachUnitQuantity": null,
+                    "averageWeightPerUnit": null,
+                    "size": {
+                        "cupListPrice": 2.7,
+                        "cupPrice": 2,
+                        "cupMeasure": "1ea",
+                        "packageType": null,
+                        "volumeSize": "10pack"
+                    },
+                    "hasShopperNotes": false,
+                    "productTag": {
+                        "tagType": "Other",
+                        "multiBuy": null,
+                        "bonusPoints": null,
+                        "additionalTag": {
+                            "name": "F2640 Boost Your Budget",
+                            "link": "/shop/content/boost-your-budget",
+                            "imagePath": "/Content/PromotionTags/F2640-BYB-tag.png",
+                            "linkTarget": "_self",
+                            "altText": "Collect 10x Everyday Rewards points"
+                        },
+                        "targetedOffer": null,
+                        "boostOffer": null
+                    },
+                    "departments": [
+                        {
+                            "id": 11,
+                            "name": "Household"
+                        }
+                    ],
+                    "subsAllowed": false,
+                    "supportsBothEachAndKgPricing": false,
+                    "adId": null,
+                    "brandSuggestionId": null,
+                    "brandSuggestionName": null,
+                    "priceUnitLabel": null,
+                    "availabilityStatus": "In Stock",
+                    "onlineSample": null,
+                    "onlineSampleRealProductMapId": 0,
+                    "isAgeRestricted": false,
+                    "isTobaccoProduct": false
+                },
+                {
+                    "type": "Product",
+                    "name": "head & shoulders dry scalp care shampoo for dry scalp",
+                    "barcode": "4987176038630",
+                    "variety": "for dry scalp",
+                    "brand": "head & shoulders",
+                    "slug": "head-shoulders-dry-scalp-care-shampoo-for-dry-scalp",
+                    "sku": "138408",
+                    "unit": "Each",
+                    "selectedPurchasingUnit": null,
+                    "price": {
+                        "originalPrice": 14.99,
+                        "salePrice": 10,
+                        "savePrice": 4.99,
+                        "savePercentage": 33,
+                        "canShowSavings": true,
+                        "hasBonusPoints": false,
+                        "isClubPrice": false,
+                        "isSpecial": true,
+                        "isNew": false,
+                        "canShowOriginalPrice": true,
+                        "discount": null,
+                        "total": null,
+                        "isTargetedOffer": false,
+                        "averagePricePerSingleUnit": null,
+                        "isBoostOffer": false,
+                        "purchasingUnitPrice": null,
+                        "orderedPrice": null,
+                        "isUsingOrderedPrice": false,
+                        "currentPricingMatchesOrderedPricing": null,
+                        "extendedListPrice": null,
+                        "originalAveragePricePerSingleUnit": null,
+                        "promotionStartDate": null,
+                        "promotionEndDate": null
+                    },
+                    "images": {
+                        "small": "https://assets.woolworths.com.au/images/2010/138408.jpg?impolicy=wowcdxwbjbx&w=65&h=65",
+                        "big": "https://assets.woolworths.com.au/images/2010/138408.jpg?impolicy=wowcdxwbjbx&w=200&h=200"
+                    },
+                    "quantity": {
+                        "min": 1,
+                        "max": 36,
+                        "increment": 1,
+                        "value": null,
+                        "quantityInOrder": null,
+                        "purchasingQuantityString": null
+                    },
+                    "stockLevel": 3,
+                    "eachUnitQuantity": null,
+                    "averageWeightPerUnit": null,
+                    "size": {
+                        "cupListPrice": 3.75,
+                        "cupPrice": 2.5,
+                        "cupMeasure": "100mL",
+                        "packageType": null,
+                        "volumeSize": "400mL"
+                    },
+                    "hasShopperNotes": false,
+                    "productTag": {
+                        "tagType": "Other",
+                        "multiBuy": null,
+                        "bonusPoints": null,
+                        "additionalTag": {
+                            "name": "F2640 Boost Your Budget",
+                            "link": "/shop/content/boost-your-budget",
+                            "imagePath": "/Content/PromotionTags/F2640-BYB-tag.png",
+                            "linkTarget": "_self",
+                            "altText": "Collect 10x Everyday Rewards points"
+                        },
+                        "targetedOffer": null,
+                        "boostOffer": null
+                    },
+                    "departments": [
+                        {
+                            "id": 10,
+                            "name": "Health & Body"
+                        }
+                    ],
+                    "subsAllowed": false,
+                    "supportsBothEachAndKgPricing": false,
+                    "adId": null,
+                    "brandSuggestionId": null,
+                    "brandSuggestionName": null,
+                    "priceUnitLabel": null,
+                    "availabilityStatus": "In Stock",
+                    "onlineSample": null,
+                    "onlineSampleRealProductMapId": 0,
+                    "isAgeRestricted": false,
+                    "isTobaccoProduct": false
+                },
+                {
+                    "type": "Product",
+                    "name": "pataks recipe base butter chicken hot",
+                    "barcode": "5011308901581",
+                    "variety": "butter chicken hot",
+                    "brand": "pataks",
+                    "slug": "pataks-recipe-base-butter-chicken-hot",
+                    "sku": "580634",
+                    "unit": "Each",
+                    "selectedPurchasingUnit": null,
+                    "price": {
+                        "originalPrice": 5.75,
+                        "salePrice": 4.5,
+                        "savePrice": 1.25,
+                        "savePercentage": 20,
+                        "canShowSavings": true,
+                        "hasBonusPoints": false,
+                        "isClubPrice": false,
+                        "isSpecial": true,
+                        "isNew": false,
+                        "canShowOriginalPrice": true,
+                        "discount": null,
+                        "total": null,
+                        "isTargetedOffer": false,
+                        "averagePricePerSingleUnit": null,
+                        "isBoostOffer": false,
+                        "purchasingUnitPrice": null,
+                        "orderedPrice": null,
+                        "isUsingOrderedPrice": false,
+                        "currentPricingMatchesOrderedPricing": null,
+                        "extendedListPrice": null,
+                        "originalAveragePricePerSingleUnit": null,
+                        "promotionStartDate": null,
+                        "promotionEndDate": null
+                    },
+                    "images": {
+                        "small": "https://assets.woolworths.com.au/images/2010/580634.jpg?impolicy=wowcdxwbjbx&w=65&h=65",
+                        "big": "https://assets.woolworths.com.au/images/2010/580634.jpg?impolicy=wowcdxwbjbx&w=200&h=200"
+                    },
+                    "quantity": {
+                        "min": 1,
+                        "max": 36,
+                        "increment": 1,
+                        "value": null,
+                        "quantityInOrder": null,
+                        "purchasingQuantityString": null
+                    },
+                    "stockLevel": 3,
+                    "eachUnitQuantity": null,
+                    "averageWeightPerUnit": null,
+                    "size": {
+                        "cupListPrice": 1.28,
+                        "cupPrice": 1,
+                        "cupMeasure": "100g",
+                        "packageType": "jar",
+                        "volumeSize": "450g"
+                    },
+                    "hasShopperNotes": false,
+                    "productTag": {
+                        "tagType": "Other",
+                        "multiBuy": null,
+                        "bonusPoints": null,
+                        "additionalTag": {
+                            "name": "F2640 Boost Your Budget",
+                            "link": "/shop/content/boost-your-budget",
+                            "imagePath": "/Content/PromotionTags/F2640-BYB-tag.png",
+                            "linkTarget": "_self",
+                            "altText": "Collect 10x Everyday Rewards points"
+                        },
+                        "targetedOffer": null,
+                        "boostOffer": null
+                    },
+                    "departments": [
+                        {
+                            "id": 7,
+                            "name": "Pantry"
+                        }
+                    ],
+                    "subsAllowed": false,
+                    "supportsBothEachAndKgPricing": false,
+                    "adId": null,
+                    "brandSuggestionId": null,
+                    "brandSuggestionName": null,
+                    "priceUnitLabel": null,
+                    "availabilityStatus": "In Stock",
+                    "onlineSample": null,
+                    "onlineSampleRealProductMapId": 0,
+                    "isAgeRestricted": false,
+                    "isTobaccoProduct": false
+                },
+                {
+                    "type": "Product",
+                    "name": "monster original energy drink zero sugar",
+                    "barcode": "9342866001267",
+                    "variety": "zero sugar",
+                    "brand": "monster original",
+                    "slug": "monster-original-energy-drink-zero-sugar",
+                    "sku": "901846",
+                    "unit": "Each",
+                    "selectedPurchasingUnit": null,
+                    "price": {
+                        "originalPrice": 3.69,
+                        "salePrice": 3,
+                        "savePrice": 0.69,
+                        "savePercentage": 0,
+                        "canShowSavings": true,
+                        "hasBonusPoints": false,
+                        "isClubPrice": false,
+                        "isSpecial": true,
+                        "isNew": false,
+                        "canShowOriginalPrice": true,
+                        "discount": null,
+                        "total": null,
+                        "isTargetedOffer": false,
+                        "averagePricePerSingleUnit": null,
+                        "isBoostOffer": false,
+                        "purchasingUnitPrice": null,
+                        "orderedPrice": null,
+                        "isUsingOrderedPrice": false,
+                        "currentPricingMatchesOrderedPricing": null,
+                        "extendedListPrice": null,
+                        "originalAveragePricePerSingleUnit": null,
+                        "promotionStartDate": null,
+                        "promotionEndDate": null
+                    },
+                    "images": {
+                        "small": "https://assets.woolworths.com.au/images/2010/901846.jpg?impolicy=wowcdxwbjbx&w=65&h=65",
+                        "big": "https://assets.woolworths.com.au/images/2010/901846.jpg?impolicy=wowcdxwbjbx&w=200&h=200"
+                    },
+                    "quantity": {
+                        "min": 1,
+                        "max": 36,
+                        "increment": 1,
+                        "value": null,
+                        "quantityInOrder": null,
+                        "purchasingQuantityString": null
+                    },
+                    "stockLevel": 3,
+                    "eachUnitQuantity": null,
+                    "averageWeightPerUnit": null,
+                    "size": {
+                        "cupListPrice": 7.38,
+                        "cupPrice": 6,
+                        "cupMeasure": "1L",
+                        "packageType": null,
+                        "volumeSize": "500mL"
+                    },
+                    "hasShopperNotes": false,
+                    "productTag": {
+                        "tagType": "Other",
+                        "multiBuy": null,
+                        "bonusPoints": null,
+                        "additionalTag": {
+                            "name": "F2640 Boost Your Budget",
+                            "link": "/shop/content/boost-your-budget",
+                            "imagePath": "/Content/PromotionTags/F2640-BYB-tag.png",
+                            "linkTarget": "_self",
+                            "altText": "Collect 10x Everyday Rewards points"
+                        },
+                        "targetedOffer": null,
+                        "boostOffer": null
+                    },
+                    "departments": [
+                        {
+                            "id": 9,
+                            "name": "Drinks"
+                        }
+                    ],
+                    "subsAllowed": false,
+                    "supportsBothEachAndKgPricing": false,
+                    "adId": null,
+                    "brandSuggestionId": null,
+                    "brandSuggestionName": null,
+                    "priceUnitLabel": null,
+                    "availabilityStatus": "In Stock",
+                    "onlineSample": null,
+                    "onlineSampleRealProductMapId": 0,
+                    "isAgeRestricted": false,
+                    "isTobaccoProduct": false
+                },
+                {
+                    "type": "Product",
+                    "name": "head & shoulders ultra men 2 in 1 shampoo & conditioner old spice",
+                    "barcode": "4902430856478",
+                    "variety": "old spice",
+                    "brand": "head & shoulders ultra men",
+                    "slug": "head-shoulders-ultra-men-2-in-1-shampoo-conditioner-old-spice",
+                    "sku": "820441",
+                    "unit": "Each",
+                    "selectedPurchasingUnit": null,
+                    "price": {
+                        "originalPrice": 16.99,
+                        "salePrice": 10,
+                        "savePrice": 6.99,
+                        "savePercentage": 40,
+                        "canShowSavings": true,
+                        "hasBonusPoints": false,
+                        "isClubPrice": false,
+                        "isSpecial": true,
+                        "isNew": false,
+                        "canShowOriginalPrice": true,
+                        "discount": null,
+                        "total": null,
+                        "isTargetedOffer": false,
+                        "averagePricePerSingleUnit": null,
+                        "isBoostOffer": false,
+                        "purchasingUnitPrice": null,
+                        "orderedPrice": null,
+                        "isUsingOrderedPrice": false,
+                        "currentPricingMatchesOrderedPricing": null,
+                        "extendedListPrice": null,
+                        "originalAveragePricePerSingleUnit": null,
+                        "promotionStartDate": null,
+                        "promotionEndDate": null
+                    },
+                    "images": {
+                        "small": "https://assets.woolworths.com.au/images/2010/820441.jpg?impolicy=wowcdxwbjbx&w=65&h=65",
+                        "big": "https://assets.woolworths.com.au/images/2010/820441.jpg?impolicy=wowcdxwbjbx&w=200&h=200"
+                    },
+                    "quantity": {
+                        "min": 1,
+                        "max": 36,
+                        "increment": 1,
+                        "value": null,
+                        "quantityInOrder": null,
+                        "purchasingQuantityString": null
+                    },
+                    "stockLevel": 3,
+                    "eachUnitQuantity": null,
+                    "averageWeightPerUnit": null,
+                    "size": {
+                        "cupListPrice": 4.25,
+                        "cupPrice": 2.5,
+                        "cupMeasure": "100mL",
+                        "packageType": null,
+                        "volumeSize": "400mL"
+                    },
+                    "hasShopperNotes": false,
+                    "productTag": {
+                        "tagType": "Other",
+                        "multiBuy": null,
+                        "bonusPoints": null,
+                        "additionalTag": {
+                            "name": "F2640 Boost Your Budget",
+                            "link": "/shop/content/boost-your-budget",
+                            "imagePath": "/Content/PromotionTags/F2640-BYB-tag.png",
+                            "linkTarget": "_self",
+                            "altText": "Collect 10x Everyday Rewards points"
+                        },
+                        "targetedOffer": null,
+                        "boostOffer": null
+                    },
+                    "departments": [
+                        {
+                            "id": 10,
+                            "name": "Health & Body"
+                        }
+                    ],
+                    "subsAllowed": false,
+                    "supportsBothEachAndKgPricing": false,
+                    "adId": null,
+                    "brandSuggestionId": null,
+                    "brandSuggestionName": null,
+                    "priceUnitLabel": null,
+                    "availabilityStatus": "In Stock",
+                    "onlineSample": null,
+                    "onlineSampleRealProductMapId": 0,
+                    "isAgeRestricted": false,
+                    "isTobaccoProduct": false
+                },
+                {
+                    "type": "Product",
+                    "name": "pataks recipe base tikka masala medium",
+                    "barcode": "5011308901499",
+                    "variety": "tikka masala medium",
+                    "brand": "pataks",
+                    "slug": "pataks-recipe-base-tikka-masala-medium",
+                    "sku": "580638",
+                    "unit": "Each",
+                    "selectedPurchasingUnit": null,
+                    "price": {
+                        "originalPrice": 5.75,
+                        "salePrice": 4.5,
+                        "savePrice": 1.25,
+                        "savePercentage": 20,
+                        "canShowSavings": true,
+                        "hasBonusPoints": false,
+                        "isClubPrice": false,
+                        "isSpecial": true,
+                        "isNew": false,
+                        "canShowOriginalPrice": true,
+                        "discount": null,
+                        "total": null,
+                        "isTargetedOffer": false,
+                        "averagePricePerSingleUnit": null,
+                        "isBoostOffer": false,
+                        "purchasingUnitPrice": null,
+                        "orderedPrice": null,
+                        "isUsingOrderedPrice": false,
+                        "currentPricingMatchesOrderedPricing": null,
+                        "extendedListPrice": null,
+                        "originalAveragePricePerSingleUnit": null,
+                        "promotionStartDate": null,
+                        "promotionEndDate": null
+                    },
+                    "images": {
+                        "small": "https://assets.woolworths.com.au/images/2010/580638.jpg?impolicy=wowcdxwbjbx&w=65&h=65",
+                        "big": "https://assets.woolworths.com.au/images/2010/580638.jpg?impolicy=wowcdxwbjbx&w=200&h=200"
+                    },
+                    "quantity": {
+                        "min": 1,
+                        "max": 36,
+                        "increment": 1,
+                        "value": null,
+                        "quantityInOrder": null,
+                        "purchasingQuantityString": null
+                    },
+                    "stockLevel": 3,
+                    "eachUnitQuantity": null,
+                    "averageWeightPerUnit": null,
+                    "size": {
+                        "cupListPrice": 1.28,
+                        "cupPrice": 1,
+                        "cupMeasure": "100g",
+                        "packageType": "jar",
+                        "volumeSize": "450g"
+                    },
+                    "hasShopperNotes": false,
+                    "productTag": {
+                        "tagType": "Other",
+                        "multiBuy": null,
+                        "bonusPoints": null,
+                        "additionalTag": {
+                            "name": "F2640 Boost Your Budget",
+                            "link": "/shop/content/boost-your-budget",
+                            "imagePath": "/Content/PromotionTags/F2640-BYB-tag.png",
+                            "linkTarget": "_self",
+                            "altText": "Collect 10x Everyday Rewards points"
+                        },
+                        "targetedOffer": null,
+                        "boostOffer": null
+                    },
+                    "departments": [
+                        {
+                            "id": 7,
+                            "name": "Pantry"
+                        }
+                    ],
+                    "subsAllowed": false,
+                    "supportsBothEachAndKgPricing": false,
+                    "adId": null,
+                    "brandSuggestionId": null,
+                    "brandSuggestionName": null,
+                    "priceUnitLabel": null,
+                    "availabilityStatus": "In Stock",
+                    "onlineSample": null,
+                    "onlineSampleRealProductMapId": 0,
+                    "isAgeRestricted": false,
+                    "isTobaccoProduct": false
+                },
+                {
+                    "type": "Product",
+                    "name": "monster energy drink ",
+                    "barcode": "70847813903",
+                    "variety": null,
+                    "brand": "monster",
+                    "slug": "monster-energy-drink",
+                    "sku": "329812",
+                    "unit": "Each",
+                    "selectedPurchasingUnit": null,
+                    "price": {
+                        "originalPrice": 3.69,
+                        "salePrice": 3,
+                        "savePrice": 0.69,
+                        "savePercentage": 0,
+                        "canShowSavings": true,
+                        "hasBonusPoints": false,
+                        "isClubPrice": false,
+                        "isSpecial": true,
+                        "isNew": false,
+                        "canShowOriginalPrice": true,
+                        "discount": null,
+                        "total": null,
+                        "isTargetedOffer": false,
+                        "averagePricePerSingleUnit": null,
+                        "isBoostOffer": false,
+                        "purchasingUnitPrice": null,
+                        "orderedPrice": null,
+                        "isUsingOrderedPrice": false,
+                        "currentPricingMatchesOrderedPricing": null,
+                        "extendedListPrice": null,
+                        "originalAveragePricePerSingleUnit": null,
+                        "promotionStartDate": null,
+                        "promotionEndDate": null
+                    },
+                    "images": {
+                        "small": "https://assets.woolworths.com.au/images/2010/329812.jpg?impolicy=wowcdxwbjbx&w=65&h=65",
+                        "big": "https://assets.woolworths.com.au/images/2010/329812.jpg?impolicy=wowcdxwbjbx&w=200&h=200"
+                    },
+                    "quantity": {
+                        "min": 1,
+                        "max": 36,
+                        "increment": 1,
+                        "value": null,
+                        "quantityInOrder": null,
+                        "purchasingQuantityString": null
+                    },
+                    "stockLevel": 3,
+                    "eachUnitQuantity": null,
+                    "averageWeightPerUnit": null,
+                    "size": {
+                        "cupListPrice": 7.38,
+                        "cupPrice": 6,
+                        "cupMeasure": "1L",
+                        "packageType": "single can",
+                        "volumeSize": "500mL"
+                    },
+                    "hasShopperNotes": false,
+                    "productTag": {
+                        "tagType": "Other",
+                        "multiBuy": null,
+                        "bonusPoints": null,
+                        "additionalTag": {
+                            "name": "F2640 Boost Your Budget",
+                            "link": "/shop/content/boost-your-budget",
+                            "imagePath": "/Content/PromotionTags/F2640-BYB-tag.png",
+                            "linkTarget": "_self",
+                            "altText": "Collect 10x Everyday Rewards points"
+                        },
+                        "targetedOffer": null,
+                        "boostOffer": null
+                    },
+                    "departments": [
+                        {
+                            "id": 9,
+                            "name": "Drinks"
+                        }
+                    ],
+                    "subsAllowed": false,
+                    "supportsBothEachAndKgPricing": false,
+                    "adId": null,
+                    "brandSuggestionId": null,
+                    "brandSuggestionName": null,
+                    "priceUnitLabel": null,
+                    "availabilityStatus": "In Stock",
+                    "onlineSample": null,
+                    "onlineSampleRealProductMapId": 0,
+                    "isAgeRestricted": false,
+                    "isTobaccoProduct": false
+                }
+            ]
+        },
+        {
+            "type": "Product",
+            "name": "fresh vegetable carrots ",
+            "barcode": "9414742351053",
+            "variety": null,
+            "brand": "fresh vegetable",
+            "slug": "fresh-vegetable-carrots",
+            "sku": "135344",
+            "unit": "Kg",
+            "selectedPurchasingUnit": null,
+            "price": {
+                "originalPrice": 2.5,
+                "salePrice": 2.5,
+                "savePrice": 0,
+                "savePercentage": 0,
+                "canShowSavings": true,
+                "hasBonusPoints": false,
+                "isClubPrice": false,
+                "isSpecial": false,
+                "isNew": false,
+                "canShowOriginalPrice": true,
+                "discount": null,
+                "total": null,
+                "isTargetedOffer": false,
+                "averagePricePerSingleUnit": 0.38,
+                "isBoostOffer": false,
+                "purchasingUnitPrice": null,
+                "orderedPrice": null,
+                "isUsingOrderedPrice": false,
+                "currentPricingMatchesOrderedPricing": null,
+                "extendedListPrice": null,
+                "originalAveragePricePerSingleUnit": null,
+                "promotionStartDate": null,
+                "promotionEndDate": null
+            },
+            "images": {
+                "small": "https://assets.woolworths.com.au/images/2010/135344.jpg?impolicy=wowcdxwbjbx&w=65&h=65",
+                "big": "https://assets.woolworths.com.au/images/2010/135344.jpg?impolicy=wowcdxwbjbx&w=200&h=200"
+            },
+            "quantity": {
+                "min": 0.1,
+                "max": 100,
+                "increment": 0.1,
+                "value": null,
+                "quantityInOrder": null,
+                "purchasingQuantityString": null
+            },
+            "stockLevel": 3,
+            "eachUnitQuantity": null,
+            "averageWeightPerUnit": 0.15,
+            "size": {
+                "cupListPrice": 2.5,
+                "cupPrice": 2.5,
+                "cupMeasure": "1kg",
+                "packageType": "loose",
+                "volumeSize": "per kg"
+            },
+            "hasShopperNotes": null,
+            "productTag": {
+                "tagType": "Other",
+                "multiBuy": null,
+                "bonusPoints": null,
+                "additionalTag": {
+                    "name": "Countdown's Own",
+                    "link": "/shop/productgroup/80842",
+                    "imagePath": "/Content/PromotionTags/F24_Own_brand.png",
+                    "linkTarget": "_self",
+                    "altText": null
+                },
+                "targetedOffer": null,
+                "boostOffer": null
+            },
+            "departments": [
+                {
+                    "id": 1,
+                    "name": "Fruit & Veg"
+                }
+            ],
+            "subsAllowed": false,
+            "supportsBothEachAndKgPricing": true,
+            "adId": null,
+            "brandSuggestionId": null,
+            "brandSuggestionName": null,
+            "priceUnitLabel": null,
+            "availabilityStatus": "In Stock",
+            "onlineSample": null,
+            "onlineSampleRealProductMapId": 0,
+            "isAgeRestricted": false,
+            "isTobaccoProduct": false
+        },
+        {
+            "type": "Product",
+            "name": "fresh vegetable broccoli head",
+            "barcode": "9414742350858",
+            "variety": "head",
+            "brand": "fresh vegetable",
+            "slug": "fresh-vegetable-broccoli-head",
+            "sku": "281082",
+            "unit": "Each",
+            "selectedPurchasingUnit": null,
+            "price": {
+                "originalPrice": 2.5,
+                "salePrice": 2.5,
+                "savePrice": 0,
+                "savePercentage": 0,
+                "canShowSavings": true,
+                "hasBonusPoints": false,
+                "isClubPrice": false,
+                "isSpecial": false,
+                "isNew": false,
+                "canShowOriginalPrice": true,
+                "discount": null,
+                "total": null,
+                "isTargetedOffer": false,
+                "averagePricePerSingleUnit": null,
+                "isBoostOffer": false,
+                "purchasingUnitPrice": null,
+                "orderedPrice": null,
+                "isUsingOrderedPrice": false,
+                "currentPricingMatchesOrderedPricing": null,
+                "extendedListPrice": null,
+                "originalAveragePricePerSingleUnit": null,
+                "promotionStartDate": null,
+                "promotionEndDate": null
+            },
+            "images": {
+                "small": "https://assets.woolworths.com.au/images/2010/281082.jpg?impolicy=wowcdxwbjbx&w=65&h=65",
+                "big": "https://assets.woolworths.com.au/images/2010/281082.jpg?impolicy=wowcdxwbjbx&w=200&h=200"
+            },
+            "quantity": {
+                "min": 1,
+                "max": 36,
+                "increment": 1,
+                "value": null,
+                "quantityInOrder": null,
+                "purchasingQuantityString": null
+            },
+            "stockLevel": 3,
+            "eachUnitQuantity": null,
+            "averageWeightPerUnit": null,
+            "size": {
+                "cupListPrice": 2.5,
+                "cupPrice": 2.5,
+                "cupMeasure": "1ea",
+                "packageType": null,
+                "volumeSize": null
+            },
+            "hasShopperNotes": null,
+            "productTag": {
+                "tagType": "IsFreshDeal",
+                "multiBuy": {
+                    "quantity": 2,
+                    "value": 4,
+                    "link": "/shop/productgroup/196583",
+                    "multiCupValue": 2
+                },
+                "bonusPoints": null,
+                "additionalTag": null,
+                "targetedOffer": null,
+                "boostOffer": null
+            },
+            "departments": [
+                {
+                    "id": 1,
+                    "name": "Fruit & Veg"
+                }
+            ],
+            "subsAllowed": false,
+            "supportsBothEachAndKgPricing": false,
+            "adId": null,
+            "brandSuggestionId": null,
+            "brandSuggestionName": null,
+            "priceUnitLabel": null,
+            "availabilityStatus": "In Stock",
+            "onlineSample": null,
+            "onlineSampleRealProductMapId": 0,
+            "isAgeRestricted": false,
+            "isTobaccoProduct": false
+        },
+        {
+            "type": "Product",
+            "name": "fresh vegetable cucumbers telegraph",
+            "barcode": "9421901390013",
+            "variety": "telegraph",
+            "brand": "fresh vegetable",
+            "slug": "fresh-vegetable-cucumbers-telegraph",
+            "sku": "281455",
+            "unit": "Each",
+            "selectedPurchasingUnit": null,
+            "price": {
+                "originalPrice": 2.95,
+                "salePrice": 2.95,
+                "savePrice": 0,
+                "savePercentage": 0,
+                "canShowSavings": true,
+                "hasBonusPoints": false,
+                "isClubPrice": false,
+                "isSpecial": false,
+                "isNew": false,
+                "canShowOriginalPrice": true,
+                "discount": null,
+                "total": null,
+                "isTargetedOffer": false,
+                "averagePricePerSingleUnit": null,
+                "isBoostOffer": false,
+                "purchasingUnitPrice": null,
+                "orderedPrice": null,
+                "isUsingOrderedPrice": false,
+                "currentPricingMatchesOrderedPricing": null,
+                "extendedListPrice": null,
+                "originalAveragePricePerSingleUnit": null,
+                "promotionStartDate": null,
+                "promotionEndDate": null
+            },
+            "images": {
+                "small": "https://assets.woolworths.com.au/images/2010/281455.jpg?impolicy=wowcdxwbjbx&w=65&h=65",
+                "big": "https://assets.woolworths.com.au/images/2010/281455.jpg?impolicy=wowcdxwbjbx&w=200&h=200"
+            },
+            "quantity": {
+                "min": 1,
+                "max": 36,
+                "increment": 1,
+                "value": null,
+                "quantityInOrder": null,
+                "purchasingQuantityString": null
+            },
+            "stockLevel": 3,
+            "eachUnitQuantity": null,
+            "averageWeightPerUnit": null,
+            "size": {
+                "cupListPrice": 2.95,
+                "cupPrice": 2.95,
+                "cupMeasure": "1ea",
+                "packageType": null,
+                "volumeSize": null
+            },
+            "hasShopperNotes": null,
+            "productTag": {
+                "tagType": "Other",
+                "multiBuy": null,
+                "bonusPoints": null,
+                "additionalTag": {
+                    "name": "Countdown's Own",
+                    "link": "/shop/productgroup/80842",
+                    "imagePath": "/Content/PromotionTags/F24_Own_brand.png",
+                    "linkTarget": "_self",
+                    "altText": null
+                },
+                "targetedOffer": null,
+                "boostOffer": null
+            },
+            "departments": [
+                {
+                    "id": 1,
+                    "name": "Fruit & Veg"
+                }
+            ],
+            "subsAllowed": false,
+            "supportsBothEachAndKgPricing": false,
+            "adId": null,
+            "brandSuggestionId": null,
+            "brandSuggestionName": null,
+            "priceUnitLabel": null,
+            "availabilityStatus": "In Stock",
+            "onlineSample": null,
+            "onlineSampleRealProductMapId": 0,
+            "isAgeRestricted": false,
+            "isTobaccoProduct": false
+        },
+        {
+            "type": "PromoTile",
+            "id": 3522,
+            "name": "F2642-CIG-BacktoSchool-CC",
+            "image": {
+                "src": "/Content/F2614-CIG-BackToSchool-Desktop.jpg",
+                "alt": "Back to school made easy"
+            },
+            "secondaryImage": {
+                "src": "/Content/F2614-CIG-BackToSchool-Mobile.jpg",
+                "alt": "Back to school made easy"
+            },
+            "action": {
+                "title": "Shop now",
+                "link": "/shop/browse/back-to-school",
+                "underlay": false,
+                "class": null
+            },
+            "content": "Back to school made easy",
+            "positionIndex": 8,
+            "additionalClassNames": ""
+        },
+        {
+            "type": "PromotionalCarousel",
+            "id": 1534,
+            "name": "F2642-CIGC-Autumn-Mandarin-AM",
+            "image": {
+                "src": "/Content/Banners/F26-AutumnCIGCD-Mandarin.jpg",
+                "alt": "NZ grown satsuma mandarins "
+            },
+            "mobileImage": {
+                "src": "/Content/Banners/F26-AutumnCIGCM-Mandarin.jpg",
+                "alt": "NZ grown satsuma mandarins "
+            },
+            "link": "/shop/content/in-season-autumn",
+            "positionIndex": 8,
+            "headingText": null,
+            "paragraphText": null,
+            "products": [
+                {
+                    "type": "Product",
+                    "name": "fresh fruit mandarins satsuma",
+                    "barcode": "9419694065102",
+                    "variety": "satsuma",
+                    "brand": "fresh fruit",
+                    "slug": "fresh-fruit-mandarins-satsuma",
+                    "sku": "227701",
+                    "unit": "Each",
+                    "selectedPurchasingUnit": null,
+                    "price": {
+                        "originalPrice": 9.99,
+                        "salePrice": 9.99,
+                        "savePrice": 0,
+                        "savePercentage": 0,
+                        "canShowSavings": true,
+                        "hasBonusPoints": false,
+                        "isClubPrice": false,
+                        "isSpecial": false,
+                        "isNew": false,
+                        "canShowOriginalPrice": true,
+                        "discount": null,
+                        "total": null,
+                        "isTargetedOffer": false,
+                        "averagePricePerSingleUnit": null,
+                        "isBoostOffer": false,
+                        "purchasingUnitPrice": null,
+                        "orderedPrice": null,
+                        "isUsingOrderedPrice": false,
+                        "currentPricingMatchesOrderedPricing": null,
+                        "extendedListPrice": null,
+                        "originalAveragePricePerSingleUnit": null,
+                        "promotionStartDate": null,
+                        "promotionEndDate": null
+                    },
+                    "images": {
+                        "small": "https://assets.woolworths.com.au/images/2010/227701.jpg?impolicy=wowcdxwbjbx&w=65&h=65",
+                        "big": "https://assets.woolworths.com.au/images/2010/227701.jpg?impolicy=wowcdxwbjbx&w=200&h=200"
+                    },
+                    "quantity": {
+                        "min": 1,
+                        "max": 36,
+                        "increment": 1,
+                        "value": null,
+                        "quantityInOrder": null,
+                        "purchasingQuantityString": null
+                    },
+                    "stockLevel": 3,
+                    "eachUnitQuantity": null,
+                    "averageWeightPerUnit": null,
+                    "size": {
+                        "cupListPrice": 9.99,
+                        "cupPrice": 9.99,
+                        "cupMeasure": "1kg",
+                        "packageType": "prepacked",
+                        "volumeSize": "1kg"
+                    },
+                    "hasShopperNotes": false,
+                    "productTag": {
+                        "tagType": "Other",
+                        "multiBuy": null,
+                        "bonusPoints": null,
+                        "additionalTag": {
+                            "name": "F26 In Season Produce April 2026 - LH",
+                            "link": "/shop/productgroup/196389",
+                            "imagePath": "/Content/PromotionTags/F24_In_season.png",
+                            "linkTarget": "_self",
+                            "altText": "Fruit & Veg In Season"
+                        },
+                        "targetedOffer": null,
+                        "boostOffer": null
+                    },
+                    "departments": [
+                        {
+                            "id": 1,
+                            "name": "Fruit & Veg"
+                        }
+                    ],
+                    "subsAllowed": false,
+                    "supportsBothEachAndKgPricing": false,
+                    "adId": null,
+                    "brandSuggestionId": null,
+                    "brandSuggestionName": null,
+                    "priceUnitLabel": null,
+                    "availabilityStatus": "In Stock",
+                    "onlineSample": null,
+                    "onlineSampleRealProductMapId": 0,
+                    "isAgeRestricted": false,
+                    "isTobaccoProduct": false
+                },
+                {
+                    "type": "Product",
+                    "name": "fresh fruit mandarins satsuma",
+                    "barcode": "9421009640027",
+                    "variety": "satsuma",
+                    "brand": "fresh fruit",
+                    "slug": "fresh-fruit-mandarins-satsuma",
+                    "sku": "143418",
+                    "unit": "Kg",
+                    "selectedPurchasingUnit": null,
+                    "price": {
+                        "originalPrice": 9.99,
+                        "salePrice": 9.99,
+                        "savePrice": 0,
+                        "savePercentage": 0,
+                        "canShowSavings": true,
+                        "hasBonusPoints": false,
+                        "isClubPrice": false,
+                        "isSpecial": false,
+                        "isNew": false,
+                        "canShowOriginalPrice": true,
+                        "discount": null,
+                        "total": null,
+                        "isTargetedOffer": false,
+                        "averagePricePerSingleUnit": 1.5,
+                        "isBoostOffer": false,
+                        "purchasingUnitPrice": null,
+                        "orderedPrice": null,
+                        "isUsingOrderedPrice": false,
+                        "currentPricingMatchesOrderedPricing": null,
+                        "extendedListPrice": null,
+                        "originalAveragePricePerSingleUnit": null,
+                        "promotionStartDate": null,
+                        "promotionEndDate": null
+                    },
+                    "images": {
+                        "small": "https://assets.woolworths.com.au/images/2010/143418.jpg?impolicy=wowcdxwbjbx&w=65&h=65",
+                        "big": "https://assets.woolworths.com.au/images/2010/143418.jpg?impolicy=wowcdxwbjbx&w=200&h=200"
+                    },
+                    "quantity": {
+                        "min": 0.1,
+                        "max": 100,
+                        "increment": 0.1,
+                        "value": null,
+                        "quantityInOrder": null,
+                        "purchasingQuantityString": null
+                    },
+                    "stockLevel": 3,
+                    "eachUnitQuantity": null,
+                    "averageWeightPerUnit": 0.15,
+                    "size": {
+                        "cupListPrice": 9.99,
+                        "cupPrice": 9.99,
+                        "cupMeasure": "1kg",
+                        "packageType": "min order 150g",
+                        "volumeSize": "per kg"
+                    },
+                    "hasShopperNotes": false,
+                    "productTag": {
+                        "tagType": "Other",
+                        "multiBuy": null,
+                        "bonusPoints": null,
+                        "additionalTag": {
+                            "name": "Countdown's Own",
+                            "link": "/shop/productgroup/80842",
+                            "imagePath": "/Content/PromotionTags/F24_Own_brand.png",
+                            "linkTarget": "_self",
+                            "altText": null
+                        },
+                        "targetedOffer": null,
+                        "boostOffer": null
+                    },
+                    "departments": [
+                        {
+                            "id": 1,
+                            "name": "Fruit & Veg"
+                        }
+                    ],
+                    "subsAllowed": false,
+                    "supportsBothEachAndKgPricing": true,
+                    "adId": null,
+                    "brandSuggestionId": null,
+                    "brandSuggestionName": null,
+                    "priceUnitLabel": null,
+                    "availabilityStatus": "In Stock",
+                    "onlineSample": null,
+                    "onlineSampleRealProductMapId": 0,
+                    "isAgeRestricted": false,
+                    "isTobaccoProduct": false
+                }
+            ]
+        },
+        {
+            "type": "Product",
+            "name": "fresh tomatoes loose",
+            "barcode": "9414742353200",
+            "variety": "loose",
+            "brand": "fresh",
+            "slug": "fresh-tomatoes-loose",
+            "sku": "149681",
+            "unit": "Kg",
+            "selectedPurchasingUnit": null,
+            "price": {
+                "originalPrice": 4.35,
+                "salePrice": 4.35,
+                "savePrice": 0,
+                "savePercentage": 0,
+                "canShowSavings": true,
+                "hasBonusPoints": false,
+                "isClubPrice": false,
+                "isSpecial": false,
+                "isNew": false,
+                "canShowOriginalPrice": true,
+                "discount": null,
+                "total": null,
+                "isTargetedOffer": false,
+                "averagePricePerSingleUnit": 0.52,
+                "isBoostOffer": false,
+                "purchasingUnitPrice": null,
+                "orderedPrice": null,
+                "isUsingOrderedPrice": false,
+                "currentPricingMatchesOrderedPricing": null,
+                "extendedListPrice": null,
+                "originalAveragePricePerSingleUnit": null,
+                "promotionStartDate": null,
+                "promotionEndDate": null
+            },
+            "images": {
+                "small": "https://assets.woolworths.com.au/images/2010/149681.jpg?impolicy=wowcdxwbjbx&w=65&h=65",
+                "big": "https://assets.woolworths.com.au/images/2010/149681.jpg?impolicy=wowcdxwbjbx&w=200&h=200"
+            },
+            "quantity": {
+                "min": 0.2,
+                "max": 100,
+                "increment": 0.1,
+                "value": null,
+                "quantityInOrder": null,
+                "purchasingQuantityString": null
+            },
+            "stockLevel": 3,
+            "eachUnitQuantity": null,
+            "averageWeightPerUnit": 0.12,
+            "size": {
+                "cupListPrice": 4.35,
+                "cupPrice": 4.35,
+                "cupMeasure": "1kg",
+                "packageType": null,
+                "volumeSize": "per kg"
+            },
+            "hasShopperNotes": null,
+            "productTag": {
+                "tagType": "Other",
+                "multiBuy": null,
+                "bonusPoints": null,
+                "additionalTag": {
+                    "name": "Countdown's Own",
+                    "link": "/shop/productgroup/80842",
+                    "imagePath": "/Content/PromotionTags/F24_Own_brand.png",
+                    "linkTarget": "_self",
+                    "altText": null
+                },
+                "targetedOffer": null,
+                "boostOffer": null
+            },
+            "departments": [
+                {
+                    "id": 1,
+                    "name": "Fruit & Veg"
+                }
+            ],
+            "subsAllowed": false,
+            "supportsBothEachAndKgPricing": true,
+            "adId": null,
+            "brandSuggestionId": null,
+            "brandSuggestionName": null,
+            "priceUnitLabel": null,
+            "availabilityStatus": "In Stock",
+            "onlineSample": null,
+            "onlineSampleRealProductMapId": 0,
+            "isAgeRestricted": false,
+            "isTobaccoProduct": false
+        },
+        {
+            "type": "Product",
+            "name": "fresh vegetable red onions peeled",
+            "barcode": "0267175000000",
+            "variety": "peeled",
+            "brand": "fresh vegetable",
+            "slug": "fresh-vegetable-red-onions-peeled",
+            "sku": "324084",
+            "unit": "Kg",
+            "selectedPurchasingUnit": null,
+            "price": {
+                "originalPrice": 5.49,
+                "salePrice": 5.49,
+                "savePrice": 0,
+                "savePercentage": 0,
+                "canShowSavings": true,
+                "hasBonusPoints": false,
+                "isClubPrice": false,
+                "isSpecial": false,
+                "isNew": false,
+                "canShowOriginalPrice": true,
+                "discount": null,
+                "total": null,
+                "isTargetedOffer": false,
+                "averagePricePerSingleUnit": 1.65,
+                "isBoostOffer": false,
+                "purchasingUnitPrice": null,
+                "orderedPrice": null,
+                "isUsingOrderedPrice": false,
+                "currentPricingMatchesOrderedPricing": null,
+                "extendedListPrice": null,
+                "originalAveragePricePerSingleUnit": null,
+                "promotionStartDate": null,
+                "promotionEndDate": null
+            },
+            "images": {
+                "small": "https://assets.woolworths.com.au/images/2010/324084.jpg?impolicy=wowcdxwbjbx&w=65&h=65",
+                "big": "https://assets.woolworths.com.au/images/2010/324084.jpg?impolicy=wowcdxwbjbx&w=200&h=200"
+            },
+            "quantity": {
+                "min": 0.3,
+                "max": 100,
+                "increment": 0.1,
+                "value": null,
+                "quantityInOrder": null,
+                "purchasingQuantityString": null
+            },
+            "stockLevel": 3,
+            "eachUnitQuantity": null,
+            "averageWeightPerUnit": 0.3,
+            "size": {
+                "cupListPrice": 5.49,
+                "cupPrice": 5.49,
+                "cupMeasure": "1kg",
+                "packageType": "loose",
+                "volumeSize": "per kg"
+            },
+            "hasShopperNotes": null,
+            "productTag": {
+                "tagType": "Other",
+                "multiBuy": null,
+                "bonusPoints": null,
+                "additionalTag": {
+                    "name": "Countdown's Own",
+                    "link": "/shop/productgroup/80842",
+                    "imagePath": "/Content/PromotionTags/F24_Own_brand.png",
+                    "linkTarget": "_self",
+                    "altText": null
+                },
+                "targetedOffer": null,
+                "boostOffer": null
+            },
+            "departments": [
+                {
+                    "id": 1,
+                    "name": "Fruit & Veg"
+                }
+            ],
+            "subsAllowed": false,
+            "supportsBothEachAndKgPricing": true,
+            "adId": null,
+            "brandSuggestionId": null,
+            "brandSuggestionName": null,
+            "priceUnitLabel": null,
+            "availabilityStatus": "In Stock",
+            "onlineSample": null,
+            "onlineSampleRealProductMapId": 0,
+            "isAgeRestricted": false,
+            "isTobaccoProduct": false
+        },
+        {
+            "type": "Product",
+            "name": "fresh vegetable sweet corn ",
+            "barcode": "9339687403257",
+            "variety": null,
+            "brand": "fresh vegetable",
+            "slug": "fresh-vegetable-sweet-corn",
+            "sku": "149374",
+            "unit": "Each",
+            "selectedPurchasingUnit": null,
+            "price": {
+                "originalPrice": 1.75,
+                "salePrice": 1.75,
+                "savePrice": 0,
+                "savePercentage": 0,
+                "canShowSavings": true,
+                "hasBonusPoints": false,
+                "isClubPrice": false,
+                "isSpecial": false,
+                "isNew": false,
+                "canShowOriginalPrice": true,
+                "discount": null,
+                "total": null,
+                "isTargetedOffer": false,
+                "averagePricePerSingleUnit": null,
+                "isBoostOffer": false,
+                "purchasingUnitPrice": null,
+                "orderedPrice": null,
+                "isUsingOrderedPrice": false,
+                "currentPricingMatchesOrderedPricing": null,
+                "extendedListPrice": null,
+                "originalAveragePricePerSingleUnit": null,
+                "promotionStartDate": null,
+                "promotionEndDate": null
+            },
+            "images": {
+                "small": "https://assets.woolworths.com.au/images/2010/149374.jpg?impolicy=wowcdxwbjbx&w=65&h=65",
+                "big": "https://assets.woolworths.com.au/images/2010/149374.jpg?impolicy=wowcdxwbjbx&w=200&h=200"
+            },
+            "quantity": {
+                "min": 1,
+                "max": 36,
+                "increment": 1,
+                "value": null,
+                "quantityInOrder": null,
+                "purchasingQuantityString": null
+            },
+            "stockLevel": 3,
+            "eachUnitQuantity": null,
+            "averageWeightPerUnit": null,
+            "size": {
+                "cupListPrice": 1.75,
+                "cupPrice": 1.75,
+                "cupMeasure": "1ea",
+                "packageType": null,
+                "volumeSize": null
+            },
+            "hasShopperNotes": null,
+            "productTag": {
+                "tagType": "IsFreshDeal",
+                "multiBuy": {
+                    "quantity": 3,
+                    "value": 4.5,
+                    "link": "/shop/productgroup/196582",
+                    "multiCupValue": 1.5
+                },
+                "bonusPoints": null,
+                "additionalTag": null,
+                "targetedOffer": null,
+                "boostOffer": null
+            },
+            "departments": [
+                {
+                    "id": 1,
+                    "name": "Fruit & Veg"
+                }
+            ],
+            "subsAllowed": false,
+            "supportsBothEachAndKgPricing": false,
+            "adId": null,
+            "brandSuggestionId": null,
+            "brandSuggestionName": null,
+            "priceUnitLabel": null,
+            "availabilityStatus": "In Stock",
+            "onlineSample": null,
+            "onlineSampleRealProductMapId": 0,
+            "isAgeRestricted": false,
+            "isTobaccoProduct": false
+        },
+        {
+            "type": "Product",
+            "name": "fresh fruit apples royal gala",
+            "barcode": "9352538000047",
+            "variety": "royal gala",
+            "brand": "fresh fruit",
+            "slug": "fresh-fruit-apples-royal-gala",
+            "sku": "155003",
+            "unit": "Kg",
+            "selectedPurchasingUnit": null,
+            "price": {
+                "originalPrice": 4.45,
+                "salePrice": 4.45,
+                "savePrice": 0,
+                "savePercentage": 0,
+                "canShowSavings": true,
+                "hasBonusPoints": false,
+                "isClubPrice": false,
+                "isSpecial": false,
+                "isNew": false,
+                "canShowOriginalPrice": true,
+                "discount": null,
+                "total": null,
+                "isTargetedOffer": false,
+                "averagePricePerSingleUnit": 0.89,
+                "isBoostOffer": false,
+                "purchasingUnitPrice": null,
+                "orderedPrice": null,
+                "isUsingOrderedPrice": false,
+                "currentPricingMatchesOrderedPricing": null,
+                "extendedListPrice": null,
+                "originalAveragePricePerSingleUnit": null,
+                "promotionStartDate": null,
+                "promotionEndDate": null
+            },
+            "images": {
+                "small": "https://assets.woolworths.com.au/images/2010/155003.jpg?impolicy=wowcdxwbjbx&w=65&h=65",
+                "big": "https://assets.woolworths.com.au/images/2010/155003.jpg?impolicy=wowcdxwbjbx&w=200&h=200"
+            },
+            "quantity": {
+                "min": 0.2,
+                "max": 100,
+                "increment": 0.1,
+                "value": null,
+                "quantityInOrder": null,
+                "purchasingQuantityString": null
+            },
+            "stockLevel": 3,
+            "eachUnitQuantity": null,
+            "averageWeightPerUnit": 0.2,
+            "size": {
+                "cupListPrice": 4.45,
+                "cupPrice": 4.45,
+                "cupMeasure": "1kg",
+                "packageType": "loose",
+                "volumeSize": null
+            },
+            "hasShopperNotes": null,
+            "productTag": {
+                "tagType": "Other",
+                "multiBuy": null,
+                "bonusPoints": null,
+                "additionalTag": {
+                    "name": "Countdown's Own",
+                    "link": "/shop/productgroup/80842",
+                    "imagePath": "/Content/PromotionTags/F24_Own_brand.png",
+                    "linkTarget": "_self",
+                    "altText": null
+                },
+                "targetedOffer": null,
+                "boostOffer": null
+            },
+            "departments": [
+                {
+                    "id": 4,
+                    "name": "Fridge & Deli"
+                }
+            ],
+            "subsAllowed": false,
+            "supportsBothEachAndKgPricing": true,
+            "adId": null,
+            "brandSuggestionId": null,
+            "brandSuggestionName": null,
+            "priceUnitLabel": null,
+            "availabilityStatus": "In Stock",
+            "onlineSample": null,
+            "onlineSampleRealProductMapId": 0,
+            "isAgeRestricted": false,
+            "isTobaccoProduct": false
+        },
+        {
+            "type": "Product",
+            "name": "woolworths fresh salad baby leaf spinach",
+            "barcode": "9400597043656",
+            "variety": "baby leaf spinach",
+            "brand": "woolworths",
+            "slug": "woolworths-fresh-salad-baby-leaf-spinach",
+            "sku": "115160",
+            "unit": "Each",
+            "selectedPurchasingUnit": null,
+            "price": {
+                "originalPrice": 4.15,
+                "salePrice": 4.15,
+                "savePrice": 0,
+                "savePercentage": 0,
+                "canShowSavings": true,
+                "hasBonusPoints": false,
+                "isClubPrice": false,
+                "isSpecial": false,
+                "isNew": false,
+                "canShowOriginalPrice": true,
+                "discount": null,
+                "total": null,
+                "isTargetedOffer": false,
+                "averagePricePerSingleUnit": null,
+                "isBoostOffer": false,
+                "purchasingUnitPrice": null,
+                "orderedPrice": null,
+                "isUsingOrderedPrice": false,
+                "currentPricingMatchesOrderedPricing": null,
+                "extendedListPrice": null,
+                "originalAveragePricePerSingleUnit": null,
+                "promotionStartDate": null,
+                "promotionEndDate": null
+            },
+            "images": {
+                "small": "https://assets.woolworths.com.au/images/2010/115160.jpg?impolicy=wowcdxwbjbx&w=65&h=65",
+                "big": "https://assets.woolworths.com.au/images/2010/115160.jpg?impolicy=wowcdxwbjbx&w=200&h=200"
+            },
+            "quantity": {
+                "min": 1,
+                "max": 36,
+                "increment": 1,
+                "value": null,
+                "quantityInOrder": null,
+                "purchasingQuantityString": null
+            },
+            "stockLevel": 3,
+            "eachUnitQuantity": null,
+            "averageWeightPerUnit": null,
+            "size": {
+                "cupListPrice": 34.58,
+                "cupPrice": 34.58,
+                "cupMeasure": "1kg",
+                "packageType": "bag",
+                "volumeSize": "120g"
+            },
+            "hasShopperNotes": null,
+            "productTag": {
+                "tagType": "Other",
+                "multiBuy": null,
+                "bonusPoints": null,
+                "additionalTag": {
+                    "name": "Countdown's Own",
+                    "link": "/shop/productgroup/80842",
+                    "imagePath": "/Content/PromotionTags/F24_Own_brand.png",
+                    "linkTarget": "_self",
+                    "altText": null
+                },
+                "targetedOffer": null,
+                "boostOffer": null
+            },
+            "departments": [
+                {
+                    "id": 1,
+                    "name": "Fruit & Veg"
+                }
+            ],
+            "subsAllowed": false,
+            "supportsBothEachAndKgPricing": false,
+            "adId": null,
+            "brandSuggestionId": null,
+            "brandSuggestionName": null,
+            "priceUnitLabel": null,
+            "availabilityStatus": "In Stock",
+            "onlineSample": null,
+            "onlineSampleRealProductMapId": 0,
+            "isAgeRestricted": false,
+            "isTobaccoProduct": false
+        },
+        {
+            "type": "Product",
+            "name": "fresh fruit apples jazz snackers",
+            "barcode": "9414582382705",
+            "variety": "jazz snackers",
+            "brand": "fresh fruit",
+            "slug": "fresh-fruit-apples-jazz-snackers",
+            "sku": "282485",
+            "unit": "Each",
+            "selectedPurchasingUnit": null,
+            "price": {
+                "originalPrice": 6.99,
+                "salePrice": 6.99,
+                "savePrice": 0,
+                "savePercentage": 0,
+                "canShowSavings": true,
+                "hasBonusPoints": false,
+                "isClubPrice": false,
+                "isSpecial": false,
+                "isNew": false,
+                "canShowOriginalPrice": true,
+                "discount": null,
+                "total": null,
+                "isTargetedOffer": false,
+                "averagePricePerSingleUnit": null,
+                "isBoostOffer": false,
+                "purchasingUnitPrice": null,
+                "orderedPrice": null,
+                "isUsingOrderedPrice": false,
+                "currentPricingMatchesOrderedPricing": null,
+                "extendedListPrice": null,
+                "originalAveragePricePerSingleUnit": null,
+                "promotionStartDate": null,
+                "promotionEndDate": null
+            },
+            "images": {
+                "small": "https://assets.woolworths.com.au/images/2010/282485.jpg?impolicy=wowcdxwbjbx&w=65&h=65",
+                "big": "https://assets.woolworths.com.au/images/2010/282485.jpg?impolicy=wowcdxwbjbx&w=200&h=200"
+            },
+            "quantity": {
+                "min": 1,
+                "max": 36,
+                "increment": 1,
+                "value": null,
+                "quantityInOrder": null,
+                "purchasingQuantityString": null
+            },
+            "stockLevel": 3,
+            "eachUnitQuantity": null,
+            "averageWeightPerUnit": null,
+            "size": {
+                "cupListPrice": 6.99,
+                "cupPrice": 6.99,
+                "cupMeasure": "1kg",
+                "packageType": "bag",
+                "volumeSize": "1kg"
+            },
+            "hasShopperNotes": null,
+            "productTag": null,
+            "departments": [
+                {
+                    "id": 4,
+                    "name": "Fridge & Deli"
+                }
+            ],
+            "subsAllowed": false,
+            "supportsBothEachAndKgPricing": false,
+            "adId": null,
+            "brandSuggestionId": null,
+            "brandSuggestionName": null,
+            "priceUnitLabel": null,
+            "availabilityStatus": "In Stock",
+            "onlineSample": null,
+            "onlineSampleRealProductMapId": 0,
+            "isAgeRestricted": false,
+            "isTobaccoProduct": false
+        },
+        {
+            "type": "Product",
+            "name": "fresh fruit oranges navel",
+            "barcode": "96704000460",
+            "variety": "navel",
+            "brand": "fresh fruit",
+            "slug": "fresh-fruit-oranges-navel",
+            "sku": "149885",
+            "unit": "Kg",
+            "selectedPurchasingUnit": null,
+            "price": {
+                "originalPrice": 7.5,
+                "salePrice": 6,
+                "savePrice": 1.5,
+                "savePercentage": 20,
+                "canShowSavings": false,
+                "hasBonusPoints": false,
+                "isClubPrice": false,
+                "isSpecial": false,
+                "isNew": false,
+                "canShowOriginalPrice": true,
+                "discount": null,
+                "total": null,
+                "isTargetedOffer": false,
+                "averagePricePerSingleUnit": 1.5,
+                "isBoostOffer": false,
+                "purchasingUnitPrice": null,
+                "orderedPrice": null,
+                "isUsingOrderedPrice": false,
+                "currentPricingMatchesOrderedPricing": null,
+                "extendedListPrice": null,
+                "originalAveragePricePerSingleUnit": null,
+                "promotionStartDate": null,
+                "promotionEndDate": null
+            },
+            "images": {
+                "small": "https://assets.woolworths.com.au/images/2010/149885.jpg?impolicy=wowcdxwbjbx&w=65&h=65",
+                "big": "https://assets.woolworths.com.au/images/2010/149885.jpg?impolicy=wowcdxwbjbx&w=200&h=200"
+            },
+            "quantity": {
+                "min": 0.2,
+                "max": 100,
+                "increment": 0.1,
+                "value": null,
+                "quantityInOrder": null,
+                "purchasingQuantityString": null
+            },
+            "stockLevel": 3,
+            "eachUnitQuantity": null,
+            "averageWeightPerUnit": 0.2,
+            "size": {
+                "cupListPrice": 7.5,
+                "cupPrice": 6,
+                "cupMeasure": "1kg",
+                "packageType": "loose",
+                "volumeSize": null
+            },
+            "hasShopperNotes": null,
+            "productTag": {
+                "tagType": "Other",
+                "multiBuy": null,
+                "bonusPoints": null,
+                "additionalTag": {
+                    "name": "Fresh Deals",
+                    "link": "",
+                    "imagePath": "/Content/PromotionTags/F24_Fresh_deal.png",
+                    "linkTarget": "_self",
+                    "altText": "Fresh Deals"
+                },
+                "targetedOffer": null,
+                "boostOffer": null
+            },
+            "departments": [
+                {
+                    "id": 4,
+                    "name": "Fridge & Deli"
+                }
+            ],
+            "subsAllowed": false,
+            "supportsBothEachAndKgPricing": true,
+            "adId": null,
+            "brandSuggestionId": null,
+            "brandSuggestionName": null,
+            "priceUnitLabel": null,
+            "availabilityStatus": "In Stock",
+            "onlineSample": null,
+            "onlineSampleRealProductMapId": 0,
+            "isAgeRestricted": false,
+            "isTobaccoProduct": false
+        },
+        {
+            "type": "PromoTile",
+            "id": 3520,
+            "name": "F2642-CIG-Autumn-Mandarin-AM",
+            "image": {
+                "src": "/Content/Banners/F26-AutumnCIGD-Mandarin.jpg",
+                "alt": "In season autumn"
+            },
+            "secondaryImage": {
+                "src": "/Content/Banners/F26-AutumnCIGM-Mandarin.jpg",
+                "alt": "In season autumn"
+            },
+            "action": {
+                "title": "Shop autumn produce",
+                "link": "/shop/content/in-season-autumn",
+                "underlay": false,
+                "class": null
+            },
+            "content": "What's in season this autumn",
+            "positionIndex": 18,
+            "additionalClassNames": ""
+        },
+        {
+            "type": "Product",
+            "name": "woolworths apples kids",
+            "barcode": "9400597062343",
+            "variety": "kids",
+            "brand": "woolworths",
+            "slug": "woolworths-apples-kids",
+            "sku": "11723",
+            "unit": "Each",
+            "selectedPurchasingUnit": null,
+            "price": {
+                "originalPrice": 5.99,
+                "salePrice": 5.99,
+                "savePrice": 0,
+                "savePercentage": 0,
+                "canShowSavings": true,
+                "hasBonusPoints": false,
+                "isClubPrice": false,
+                "isSpecial": false,
+                "isNew": false,
+                "canShowOriginalPrice": true,
+                "discount": null,
+                "total": null,
+                "isTargetedOffer": false,
+                "averagePricePerSingleUnit": null,
+                "isBoostOffer": false,
+                "purchasingUnitPrice": null,
+                "orderedPrice": null,
+                "isUsingOrderedPrice": false,
+                "currentPricingMatchesOrderedPricing": null,
+                "extendedListPrice": null,
+                "originalAveragePricePerSingleUnit": null,
+                "promotionStartDate": null,
+                "promotionEndDate": null
+            },
+            "images": {
+                "small": "https://assets.woolworths.com.au/images/2010/11723.jpg?impolicy=wowcdxwbjbx&w=65&h=65",
+                "big": "https://assets.woolworths.com.au/images/2010/11723.jpg?impolicy=wowcdxwbjbx&w=200&h=200"
+            },
+            "quantity": {
+                "min": 1,
+                "max": 36,
+                "increment": 1,
+                "value": null,
+                "quantityInOrder": null,
+                "purchasingQuantityString": null
+            },
+            "stockLevel": 3,
+            "eachUnitQuantity": null,
+            "averageWeightPerUnit": null,
+            "size": {
+                "cupListPrice": 5.99,
+                "cupPrice": 5.99,
+                "cupMeasure": "1kg",
+                "packageType": null,
+                "volumeSize": "1kg"
+            },
+            "hasShopperNotes": null,
+            "productTag": {
+                "tagType": "Other",
+                "multiBuy": null,
+                "bonusPoints": null,
+                "additionalTag": {
+                    "name": "Countdown's Own",
+                    "link": "/shop/productgroup/80842",
+                    "imagePath": "/Content/PromotionTags/F24_Own_brand.png",
+                    "linkTarget": "_self",
+                    "altText": null
+                },
+                "targetedOffer": null,
+                "boostOffer": null
+            },
+            "departments": [
+                {
+                    "id": 16,
+                    "name": "Back to School"
+                }
+            ],
+            "subsAllowed": false,
+            "supportsBothEachAndKgPricing": false,
+            "adId": null,
+            "brandSuggestionId": null,
+            "brandSuggestionName": null,
+            "priceUnitLabel": null,
+            "availabilityStatus": "In Stock",
+            "onlineSample": null,
+            "onlineSampleRealProductMapId": 0,
+            "isAgeRestricted": false,
+            "isTobaccoProduct": false
+        },
+        {
+            "type": "Product",
+            "name": "fresh vegetable potatoes baby perlas",
+            "barcode": "9414316400040",
+            "variety": "baby perlas",
+            "brand": "fresh vegetable",
+            "slug": "fresh-vegetable-potatoes-baby-perlas",
+            "sku": "337557",
+            "unit": "Each",
+            "selectedPurchasingUnit": null,
+            "price": {
+                "originalPrice": 5.9,
+                "salePrice": 5.9,
+                "savePrice": 0,
+                "savePercentage": 0,
+                "canShowSavings": true,
+                "hasBonusPoints": false,
+                "isClubPrice": false,
+                "isSpecial": false,
+                "isNew": false,
+                "canShowOriginalPrice": true,
+                "discount": null,
+                "total": null,
+                "isTargetedOffer": false,
+                "averagePricePerSingleUnit": null,
+                "isBoostOffer": false,
+                "purchasingUnitPrice": null,
+                "orderedPrice": null,
+                "isUsingOrderedPrice": false,
+                "currentPricingMatchesOrderedPricing": null,
+                "extendedListPrice": null,
+                "originalAveragePricePerSingleUnit": null,
+                "promotionStartDate": null,
+                "promotionEndDate": null
+            },
+            "images": {
+                "small": "https://assets.woolworths.com.au/images/2010/337557.jpg?impolicy=wowcdxwbjbx&w=65&h=65",
+                "big": "https://assets.woolworths.com.au/images/2010/337557.jpg?impolicy=wowcdxwbjbx&w=200&h=200"
+            },
+            "quantity": {
+                "min": 1,
+                "max": 36,
+                "increment": 1,
+                "value": null,
+                "quantityInOrder": null,
+                "purchasingQuantityString": null
+            },
+            "stockLevel": 3,
+            "eachUnitQuantity": null,
+            "averageWeightPerUnit": null,
+            "size": {
+                "cupListPrice": 8.43,
+                "cupPrice": 8.43,
+                "cupMeasure": "1kg",
+                "packageType": "bag",
+                "volumeSize": "700g"
+            },
+            "hasShopperNotes": null,
+            "productTag": null,
+            "departments": [
+                {
+                    "id": 1,
+                    "name": "Fruit & Veg"
+                }
+            ],
+            "subsAllowed": false,
+            "supportsBothEachAndKgPricing": false,
+            "adId": null,
+            "brandSuggestionId": null,
+            "brandSuggestionName": null,
+            "priceUnitLabel": null,
+            "availabilityStatus": "In Stock",
+            "onlineSample": null,
+            "onlineSampleRealProductMapId": 0,
+            "isAgeRestricted": false,
+            "isTobaccoProduct": false
+        },
+        {
+            "type": "Product",
+            "name": "leaderbrand lettuce crispy iceberg",
+            "barcode": "9421904598010",
+            "variety": "crispy iceberg",
+            "brand": "leaderbrand",
+            "slug": "leaderbrand-lettuce-crispy-iceberg",
+            "sku": "194870",
+            "unit": "Each",
+            "selectedPurchasingUnit": null,
+            "price": {
+                "originalPrice": 4,
+                "salePrice": 3.5,
+                "savePrice": 0.5,
+                "savePercentage": 0,
+                "canShowSavings": true,
+                "hasBonusPoints": false,
+                "isClubPrice": true,
+                "isSpecial": true,
+                "isNew": false,
+                "canShowOriginalPrice": true,
+                "discount": null,
+                "total": null,
+                "isTargetedOffer": false,
+                "averagePricePerSingleUnit": null,
+                "isBoostOffer": false,
+                "purchasingUnitPrice": null,
+                "orderedPrice": null,
+                "isUsingOrderedPrice": false,
+                "currentPricingMatchesOrderedPricing": null,
+                "extendedListPrice": null,
+                "originalAveragePricePerSingleUnit": null,
+                "promotionStartDate": null,
+                "promotionEndDate": null
+            },
+            "images": {
+                "small": "https://assets.woolworths.com.au/images/2010/194870.jpg?impolicy=wowcdxwbjbx&w=65&h=65",
+                "big": "https://assets.woolworths.com.au/images/2010/194870.jpg?impolicy=wowcdxwbjbx&w=200&h=200"
+            },
+            "quantity": {
+                "min": 1,
+                "max": 36,
+                "increment": 1,
+                "value": null,
+                "quantityInOrder": null,
+                "purchasingQuantityString": null
+            },
+            "stockLevel": 3,
+            "eachUnitQuantity": null,
+            "averageWeightPerUnit": null,
+            "size": {
+                "cupListPrice": 4,
+                "cupPrice": 3.5,
+                "cupMeasure": "1ea",
+                "packageType": null,
+                "volumeSize": null
+            },
+            "hasShopperNotes": null,
+            "productTag": {
+                "tagType": "IsClubPrice",
+                "multiBuy": null,
+                "bonusPoints": null,
+                "additionalTag": null,
+                "targetedOffer": null,
+                "boostOffer": null
+            },
+            "departments": [
+                {
+                    "id": 1,
+                    "name": "Fruit & Veg"
+                }
+            ],
+            "subsAllowed": false,
+            "supportsBothEachAndKgPricing": false,
+            "adId": null,
+            "brandSuggestionId": null,
+            "brandSuggestionName": null,
+            "priceUnitLabel": null,
+            "availabilityStatus": "In Stock",
+            "onlineSample": null,
+            "onlineSampleRealProductMapId": 0,
+            "isAgeRestricted": false,
+            "isTobaccoProduct": false
+        }
+    ]
+}

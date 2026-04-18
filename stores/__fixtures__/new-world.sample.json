@@ -1,0 +1,50 @@
+{
+    "note": "Synthetic fixture representing Algolia API response shape for New World. Live capture requires FS_EMAIL/FS_PASSWORD credentials.",
+    "capturedAt": "2026-04-18T00:00:00.000Z",
+    "sampleHits": [
+        {
+            "productID": "NW001",
+            "name": "Organic Bananas",
+            "brand": "Fresh Produce",
+            "salePrice": 3.49,
+            "price": 3.49,
+            "unitOfMeasure": "kg",
+            "size": "1",
+            "productUrl": "/shop/product/NW001",
+            "mappedCategory": "Fruit & Vegetables"
+        },
+        {
+            "productID": "NW002",
+            "name": "Vogels Original Mixed Grain Bread",
+            "brand": "Vogels",
+            "salePrice": 6.99,
+            "price": 6.99,
+            "unitOfMeasure": "ea",
+            "size": "1",
+            "productUrl": "/shop/product/NW002",
+            "mappedCategory": "Bakery"
+        },
+        {
+            "productID": "NW003",
+            "name": "Anchor Blue Milk",
+            "brand": "Anchor",
+            "salePrice": 4.29,
+            "price": 4.29,
+            "unitOfMeasure": "l",
+            "size": "2",
+            "productUrl": "/shop/product/NW003",
+            "mappedCategory": "Dairy & Eggs"
+        },
+        {
+            "productID": "NW004",
+            "name": "No Price Item",
+            "brand": "Test",
+            "salePrice": null,
+            "price": null,
+            "unitOfMeasure": "ea",
+            "size": "1",
+            "productUrl": "/shop/product/NW004",
+            "mappedCategory": "Pantry"
+        }
+    ]
+}

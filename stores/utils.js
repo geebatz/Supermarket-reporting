@@ -62,6 +62,15 @@ exports.globalUnits = {
     lt: { unit: "ml", factor: 1000 },
     liter: { unit: "ml", factor: 1000 },
     wg: { unit: "wg", factor: 1 },
+    // NZ-specific pack words
+    ea: { unit: "stk", factor: 1 },
+    each: { unit: "stk", factor: 1 },
+    pk: { unit: "stk", factor: 1 },
+    pack: { unit: "stk", factor: 1 },
+    bag: { unit: "stk", factor: 1 },
+    bottle: { unit: "stk", factor: 1 },
+    can: { unit: "stk", factor: 1 },
+    bunch: { unit: "stk", factor: 1 },
 };
 
 exports.convertUnit = function (item, units, store, fallback) {

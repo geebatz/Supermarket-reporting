@@ -1,0 +1,66 @@
+{
+    "base": "https://www.paknsave.co.nz",
+    "capturedAt": "2026-04-17T22:13:15.646Z",
+    "apiProbes": [
+        {
+            "url": "https://www.paknsave.co.nz/api/v1/products?query=bread&take=5",
+            "status": 404,
+            "contentType": "text/html; charset=utf-8",
+            "isJson": false,
+            "bodyPreview": "<!DOCTYPE html><html lang=\"en\"><head><meta charSet=\"utf-8\" data-next-head=\"\"/><meta name=\"viewport\" content=\"width=device-width\" data-next-head=\"\"/><title data-next-head=\"\">PAK&#x27;nSAVE</title><link"
+        },
+        {
+            "url": "https://www.paknsave.co.nz/api/v1/products/search?query=bread",
+            "status": 404,
+            "contentType": "text/html; charset=utf-8",
+            "isJson": false,
+            "bodyPreview": "<!DOCTYPE html><html lang=\"en\"><head><meta charSet=\"utf-8\" data-next-head=\"\"/><meta name=\"viewport\" content=\"width=device-width\" data-next-head=\"\"/><title data-next-head=\"\">PAK&#x27;nSAVE</title><link"
+        },
+        {
+            "url": "https://www.paknsave.co.nz/next/api/products?query=bread",
+            "status": 404,
+            "contentType": "text/html; charset=utf-8",
+            "isJson": false,
+            "bodyPreview": "<!DOCTYPE html><html lang=\"en\"><head><meta charSet=\"utf-8\" data-next-head=\"\"/><meta name=\"viewport\" content=\"width=device-width\" data-next-head=\"\"/><title data-next-head=\"\">PAK&#x27;nSAVE</title><link"
+        },
+        {
+            "url": "https://www.paknsave.co.nz/next-api/products?query=bread",
+            "status": 404,
+            "contentType": "text/html; charset=utf-8",
+            "isJson": false,
+            "bodyPreview": "<!DOCTYPE html><html lang=\"en\"><head><meta charSet=\"utf-8\" data-next-head=\"\"/><meta name=\"viewport\" content=\"width=device-width\" data-next-head=\"\"/><title data-next-head=\"\">PAK&#x27;nSAVE</title><link"
+        },
+        {
+            "url": "https://www.paknsave.co.nz/api/product-search?q=bread",
+            "status": 404,
+            "contentType": "text/html; charset=utf-8",
+            "isJson": false,
+            "bodyPreview": "<!DOCTYPE html><html lang=\"en\"><head><meta charSet=\"utf-8\" data-next-head=\"\"/><meta name=\"viewport\" content=\"width=device-width\" data-next-head=\"\"/><title data-next-head=\"\">PAK&#x27;nSAVE</title><link"
+        },
+        {
+            "url": "https://www.paknsave.co.nz/_next/data/latest/shop/category/fresh-foods.json",
+            "status": 404,
+            "contentType": "text/html; charset=utf-8",
+            "isJson": false,
+            "bodyPreview": "<!DOCTYPE html><html lang=\"en\"><head><meta charSet=\"utf-8\" data-next-head=\"\"/><meta name=\"viewport\" content=\"width=device-width\" data-next-head=\"\"/><title data-next-head=\"\">PAK&#x27;nSAVE</title><link"
+        }
+    ],
+    "pageProbes": [
+        {
+            "url": "https://www.paknsave.co.nz/",
+            "status": 403,
+            "length": 4952
+        },
+        {
+            "url": "https://www.paknsave.co.nz/shop/category/fresh-foods-and-bakery",
+            "status": 403,
+            "length": 5103
+        },
+        {
+            "url": "https://www.paknsave.co.nz/shop/category/pantry",
+            "status": 403,
+            "length": 5034
+        }
+    ],
+    "nextData": null
+}

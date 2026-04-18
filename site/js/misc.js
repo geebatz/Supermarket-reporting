@@ -306,7 +306,7 @@ exports.itemsToCSV = (items) => {
  */
 exports.numberToLocale = (number) => {
     try {
-        let locale = "at-DE";
+        let locale = "en-NZ";
         if (navigator) {
             locale = navigator.language;
         }

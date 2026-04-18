@@ -279,6 +279,7 @@ class ItemsList extends View {
             quantity = parseFloat((0.001 * quantity).toFixed(2));
             unit = unit === "ml" ? "l" : "kg";
         }
+        if (unit === "stk") unit = "ea";
         let percentageChange = "";
         if (prevPrice != -1) {
             percentageChange = Math.round(((price - prevPrice) / prevPrice) * 100);
@@ -289,7 +290,7 @@ class ItemsList extends View {
         if (showUnitPrice) {
             if (item.unit === "g") priceUnit = " / kg";
             else if (item.unit === "ml") priceUnit = " / l";
-            else priceUnit = " / stk";
+            else priceUnit = " / ea";
         }
 
         let priceHistory = "";
@@ -312,7 +313,9 @@ class ItemsList extends View {
                         <td>
                             <div style="width: ${priceBase * currPrice}px"
                                 class="${textBold} price-line ${increase > 0 ? "bg-red-500" : "bg-green-500"}">
-                                € ${currPrice.toFixed(2)} ${priceUnit}
+                                ${new Intl.NumberFormat("en-NZ", { style: "currency", currency: "NZD" }).format(currPrice)}${
+                priceUnit ? ` ${priceUnit}` : ""
+            }
                             </div>
                         </td>
                         ${
@@ -336,7 +339,9 @@ class ItemsList extends View {
         elements.name.href = stores[item.store].getUrl(item);
         elements.name.innerHTML = this.highlightMatches(this.model.lastQueryTokens ?? [], item.name) + (item.unavailable ? " 💀" : "");
         elements.quantity.innerText = (item.isWeighted ? "⚖ " : "") + `${quantity} ${unit}`;
-        elements.price.innerText = `€ ${Number(showUnitPrice ? unitPrice : price).toFixed(2)} ${priceUnit}`;
+        elements.price.innerText =
+            new Intl.NumberFormat("en-NZ", { style: "currency", currency: "NZD" }).format(Number(showUnitPrice ? unitPrice : price)) +
+            (priceUnit ? ` ${priceUnit}` : "");
         elements.priceHistory.innerHTML = priceHistory;
         elements.percentageChange.classList.add(percentageChange > 0 ? "text-red-500" : percentageChange < 0 ? "text-green-500" : "hidden");
         elements.percentageChange.innerText = `${percentageChange > 0 ? "+" + percentageChange : percentageChange}%`;

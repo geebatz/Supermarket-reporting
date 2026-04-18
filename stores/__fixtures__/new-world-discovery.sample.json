@@ -1,0 +1,66 @@
+{
+    "base": "https://www.newworld.co.nz",
+    "capturedAt": "2026-04-17T22:12:52.890Z",
+    "apiProbes": [
+        {
+            "url": "https://www.newworld.co.nz/api/v1/products?query=bread&take=5",
+            "status": 404,
+            "contentType": "text/html; charset=utf-8",
+            "isJson": false,
+            "bodyPreview": "<!DOCTYPE html><html lang=\"en\"><head><meta charSet=\"utf-8\" data-next-head=\"\"/><meta name=\"viewport\" content=\"width=device-width\" data-next-head=\"\"/><title data-next-head=\"\">New World</title><link rel="
+        },
+        {
+            "url": "https://www.newworld.co.nz/api/v1/products/search?query=bread",
+            "status": 404,
+            "contentType": "text/html; charset=utf-8",
+            "isJson": false,
+            "bodyPreview": "<!DOCTYPE html><html lang=\"en\"><head><meta charSet=\"utf-8\" data-next-head=\"\"/><meta name=\"viewport\" content=\"width=device-width\" data-next-head=\"\"/><title data-next-head=\"\">New World</title><link rel="
+        },
+        {
+            "url": "https://www.newworld.co.nz/next/api/products?query=bread",
+            "status": 404,
+            "contentType": "text/html; charset=utf-8",
+            "isJson": false,
+            "bodyPreview": "<!DOCTYPE html><html lang=\"en\"><head><meta charSet=\"utf-8\" data-next-head=\"\"/><meta name=\"viewport\" content=\"width=device-width\" data-next-head=\"\"/><title data-next-head=\"\">New World</title><link rel="
+        },
+        {
+            "url": "https://www.newworld.co.nz/next-api/products?query=bread",
+            "status": 404,
+            "contentType": "text/html; charset=utf-8",
+            "isJson": false,
+            "bodyPreview": "<!DOCTYPE html><html lang=\"en\"><head><meta charSet=\"utf-8\" data-next-head=\"\"/><meta name=\"viewport\" content=\"width=device-width\" data-next-head=\"\"/><title data-next-head=\"\">New World</title><link rel="
+        },
+        {
+            "url": "https://www.newworld.co.nz/api/product-search?q=bread",
+            "status": 404,
+            "contentType": "text/html; charset=utf-8",
+            "isJson": false,
+            "bodyPreview": "<!DOCTYPE html><html lang=\"en\"><head><meta charSet=\"utf-8\" data-next-head=\"\"/><meta name=\"viewport\" content=\"width=device-width\" data-next-head=\"\"/><title data-next-head=\"\">New World</title><link rel="
+        },
+        {
+            "url": "https://www.newworld.co.nz/_next/data/latest/shop/category/fresh-foods.json",
+            "status": 404,
+            "contentType": "text/html; charset=utf-8",
+            "isJson": false,
+            "bodyPreview": "<!DOCTYPE html><html lang=\"en\"><head><meta charSet=\"utf-8\" data-next-head=\"\"/><meta name=\"viewport\" content=\"width=device-width\" data-next-head=\"\"/><title data-next-head=\"\">New World</title><link rel="
+        }
+    ],
+    "pageProbes": [
+        {
+            "url": "https://www.newworld.co.nz/",
+            "status": 403,
+            "length": 5450
+        },
+        {
+            "url": "https://www.newworld.co.nz/shop/category/fresh-foods-and-bakery",
+            "status": 403,
+            "length": 5601
+        },
+        {
+            "url": "https://www.newworld.co.nz/shop/category/pantry",
+            "status": 403,
+            "length": 5532
+        }
+    ],
+    "nextData": null
+}

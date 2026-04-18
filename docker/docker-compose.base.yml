@@ -1,10 +1,9 @@
-version: "3"
 services:
     web:
         image: nginx:1.21.6
         container_name: hp_nginx
         restart: always
-        links:
+        depends_on:
             - site
         volumes:
             - ./server.conf:/etc/nginx/conf.d/default.conf
@@ -19,6 +18,9 @@ services:
             context: .
         container_name: hp_site
         restart: always
+        env_file:
+            - path: ../.env.newworld
+              required: false
         volumes:
             - ..:/heisse-preise
             - ./data/:/heisse-preise/data

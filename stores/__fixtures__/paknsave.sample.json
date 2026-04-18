@@ -1,0 +1,50 @@
+{
+    "note": "Synthetic fixture representing Algolia API response shape for PAK'nSAVE. Live capture requires FS_EMAIL/FS_PASSWORD credentials.",
+    "capturedAt": "2026-04-18T00:00:00.000Z",
+    "sampleHits": [
+        {
+            "productID": "PNS001",
+            "name": "Bananas",
+            "brand": "Fresh Produce",
+            "salePrice": 2.99,
+            "price": 2.99,
+            "unitOfMeasure": "kg",
+            "size": "1",
+            "productUrl": "/shop/product/PNS001",
+            "mappedCategory": "Fruit & Vegetables"
+        },
+        {
+            "productID": "PNS002",
+            "name": "Tip Top Bread White",
+            "brand": "Tip Top",
+            "salePrice": 3.49,
+            "price": 3.49,
+            "unitOfMeasure": "ea",
+            "size": "1",
+            "productUrl": "/shop/product/PNS002",
+            "mappedCategory": "Bakery"
+        },
+        {
+            "productID": "PNS003",
+            "name": "Pams Blue Milk",
+            "brand": "Pams",
+            "salePrice": 3.79,
+            "price": 3.79,
+            "unitOfMeasure": "l",
+            "size": "2",
+            "productUrl": "/shop/product/PNS003",
+            "mappedCategory": "Dairy & Eggs"
+        },
+        {
+            "productID": "PNS004",
+            "name": "No Price Item",
+            "brand": "Test",
+            "salePrice": null,
+            "price": null,
+            "unitOfMeasure": "ea",
+            "size": "1",
+            "productUrl": "/shop/product/PNS004",
+            "mappedCategory": "Pantry"
+        }
+    ]
+}

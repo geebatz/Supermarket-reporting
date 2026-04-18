@@ -1,0 +1,14 @@
+[
+  { "id": "fruit-veg", "description": "Fruit & Veg", "url": "https://www.woolworths.co.nz/shop/browse/fruit-veg", "code": "00" },
+  { "id": "bakery", "description": "Bakery", "url": "https://www.woolworths.co.nz/shop/browse/bakery", "code": "10" },
+  { "id": "fridge-deli", "description": "Fridge & Deli", "url": "https://www.woolworths.co.nz/shop/browse/fridge-deli", "code": "20" },
+  { "id": "pantry", "description": "Pantry", "url": "https://www.woolworths.co.nz/shop/browse/pantry", "code": "30" },
+  { "id": "frozen", "description": "Frozen", "url": "https://www.woolworths.co.nz/shop/browse/frozen", "code": "40" },
+  { "id": "drinks", "description": "Drinks", "url": "https://www.woolworths.co.nz/shop/browse/drinks", "code": "50" },
+  { "id": "meat-seafood", "description": "Meat & Seafood", "url": "https://www.woolworths.co.nz/shop/browse/meat-seafood", "code": "60" },
+  { "id": "household", "description": "Household", "url": "https://www.woolworths.co.nz/shop/browse/household", "code": "70" },
+  { "id": "baby-child", "description": "Baby & Child", "url": "https://www.woolworths.co.nz/shop/browse/baby-child", "code": "80" },
+  { "id": "pets", "description": "Pets", "url": "https://www.woolworths.co.nz/shop/browse/pets", "code": "90" },
+  { "id": "beauty-personal-care", "description": "Beauty & Personal Care", "url": "https://www.woolworths.co.nz/shop/browse/beauty-personal-care", "code": "A0" },
+  { "id": "health-wellness", "description": "Health & Wellness", "url": "https://www.woolworths.co.nz/shop/browse/health-wellness", "code": "B0" }
+]
